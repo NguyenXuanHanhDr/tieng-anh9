@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Tiếng Anh Lớp 9 Cùng Bác Hạnh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef6f3; --surface:#ffffff; --surface2:#e2f0ea; --ink:#12312b; --muted:#4a6a62;
+  --teal:#0e7c6b; --teal-dark:#0a5c50; --amber:#f2a81d; --amber-soft:#fff3d6;
+  --coral:#e85d3f; --line:#cfe3db; --good:#178a4c; --bad:#c0392b; --radius:18px;
+  --shadow:0 10px 30px rgba(10,60,50,.12);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0d1f1b; --surface:#163029; --surface2:#1d3d34; --ink:#e8f4f0; --muted:#a7c6bb;
+  --teal:#2bb79d; --teal-dark:#7fd8c6; --amber:#ffb62e; --amber-soft:#3a2f14; --line:#2a4d42; --shadow:0 10px 30px rgba(0,0,0,.4); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,[role="button"],select,input,textarea{font-family:inherit;min-height:44px}
+button{cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 48px}
+.hero{background:linear-gradient(135deg,#0a5c50,#0e7c6b 55%,#12997f);color:#fff;padding:24px 0 18px;position:relative;overflow:hidden}
+.hero::after{content:"ABC";position:absolute;right:-10px;top:-28px;font-family:"Space Grotesk";font-weight:700;font-size:150px;opacity:.08;letter-spacing:-6px}
+.hero .wrap{padding-bottom:6px}
+.hero h1{font-size:clamp(28px,5.5vw,44px);line-height:1.12;margin:6px 0 8px;font-weight:900;letter-spacing:-.02em}
+.hero p{margin:0;max-width:640px;color:#d9f2ea;font-size:16.5px}
+.tag{display:inline-block;background:var(--amber);color:#231a00;font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px;letter-spacing:.02em}
+.dedicate{margin-top:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:12px 14px;font-size:15px;max-width:640px}
+.dedicate b{color:#ffe08a}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 16px;box-shadow:var(--shadow);font-weight:700}
+.stat span{color:var(--teal);font-size:20px;font-weight:900}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.controls label{font-weight:700;font-size:14.5px;color:var(--muted)}
+select{padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--surface);color:var(--ink);font-size:16px;font-weight:600}
+.seg{display:inline-flex;border:2px solid var(--teal);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:transparent;padding:8px 16px;font-weight:800;color:var(--teal)}
+.seg button.on{background:var(--teal);color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 14px;position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 0}
+.tabs button{border:2px solid var(--teal);background:var(--surface);color:var(--teal-dark);border-radius:999px;padding:10px 18px;font-weight:800;font-size:16px}
+.tabs button.on{background:var(--teal);color:#fff}
+h2.sec{font-size:24px;margin:22px 0 6px;font-weight:900}
+.sub{color:var(--muted);margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px;text-align:left;width:100%}
+.card .uno{font-family:"Space Grotesk";font-weight:700;color:var(--teal);font-size:13px;letter-spacing:.08em}
+.card h3{margin:0;font-size:19px;line-height:1.3}
+.card .vi{color:var(--muted);font-size:14.5px}
+.card .gram{font-size:13.5px;background:var(--surface2);border-radius:8px;padding:6px 9px;color:var(--ink)}
+.card .go{margin-top:auto;font-weight:800;color:var(--teal)}
+.badge-done{display:inline-block;background:var(--good);color:#fff;font-size:12.5px;font-weight:800;border-radius:999px;padding:3px 10px}
+.backbtn{border:2px solid var(--teal);background:var(--surface);color:var(--teal-dark);border-radius:999px;padding:9px 18px;font-weight:800;margin-bottom:14px}
+.lesson h2{font-size:27px;margin:4px 0 2px}
+.skillnav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.skillnav button{border-radius:12px;border:2px solid var(--line);background:var(--surface);padding:9px 15px;font-weight:800;color:var(--ink)}
+.skillnav button.on{border-color:var(--amber);background:var(--amber-soft)}
+.subnav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.subnav button{border-radius:999px;border:2px solid var(--teal);background:var(--surface);padding:7px 14px;font-weight:800;color:var(--teal-dark);font-size:15px}
+.subnav button.on{background:var(--teal);color:#fff}
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.vword{background:var(--surface2);border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.vword b{font-size:18px}.vword .ipa{color:var(--muted);font-size:13.5px;display:block}
+.vword .mean{font-size:14.5px;display:block}
+.vword .ex{font-size:13.5px;color:var(--muted);font-style:italic;display:block;margin-top:4px}
+.spk{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--teal);color:#fff;font-size:20px}
+.passage{background:var(--surface2);border-radius:14px;padding:16px;font-size:17.5px}
+.q{margin:16px 0}.q p{font-weight:700;margin:0 0 8px}
+.opts{display:grid;gap:8px}
+.opt{border:2px solid var(--line);background:var(--surface);border-radius:12px;padding:11px 14px;text-align:left;font-size:16px;font-weight:600;width:100%}
+.opt.correct{border-color:var(--good);background:#e6f6ec;color:#0d5c31}
+.opt.wrong{border-color:var(--bad);background:#fdecea;color:#7c1d12}
+.opt:disabled{opacity:.85;cursor:default}
+@media (prefers-color-scheme: dark){.opt.correct{background:#123c24;color:#b9f0cd}.opt.wrong{background:#451a14;color:#ffc9c0}}
+.explain{font-size:14.5px;color:var(--muted);margin-top:6px}
+.bigbtn{background:var(--teal);color:#fff;border:0;border-radius:12px;padding:12px 22px;font-weight:800;font-size:16.5px}
+.bigbtn.amber{background:var(--amber);color:#231a00}
+.bigbtn.rec{background:var(--coral);color:#fff}
+.ghost{background:transparent;border:2px solid var(--teal);color:var(--teal-dark);border-radius:12px;padding:10px 18px;font-weight:800}
+textarea{width:100%;border:2px solid var(--line);border-radius:12px;padding:12px;font-size:16.5px;background:var(--surface);color:var(--ink);min-height:110px}
+input[type="text"]{border:2px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16.5px;background:var(--surface);color:var(--ink)}
+.model{background:var(--amber-soft);border-radius:12px;padding:12px 14px;margin-top:10px;font-size:15.5px}
+.hidden{display:none!important}
+.scorebox{background:var(--surface2);border-radius:12px;padding:12px 14px;font-weight:700;margin-top:12px}
+.badgegrid{display:flex;flex-wrap:wrap;gap:10px}
+.badge{background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:12px 16px;font-weight:800;opacity:.45}
+.badge.earned{opacity:1;border-color:var(--amber);background:var(--amber-soft)}
+footer{margin-top:40px;border-top:2px solid var(--line);padding-top:18px;color:var(--muted);font-size:14.5px}
+footer b{color:var(--ink)}
+.kbd{background:var(--surface2);border-radius:6px;padding:1px 7px;font-weight:700}
+.progressbar{height:12px;background:var(--surface2);border-radius:999px;overflow:hidden}
+.progressbar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--amber));width:0%}
+.toast{position:fixed;left:50%;bottom:calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translateX(-50%);background:var(--teal-dark);color:#fff;padding:12px 20px;border-radius:999px;font-weight:800;box-shadow:var(--shadow);z-index:60;max-width:92vw;text-align:center}
+.flashcard{background:var(--surface2);border-radius:16px;padding:22px 18px;text-align:center;min-height:170px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.flashcard .fw{font-size:27px;font-weight:900}
+.flashcard .fi{color:var(--muted)}
+.flashcard .fm{font-size:19px;font-weight:700}
+.flashcard .fe{font-style:italic;color:var(--muted);font-size:15px}
+.fcbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+.frame{background:var(--surface2);border-radius:12px;padding:10px 14px;margin:8px 0;font-size:15.5px}
+.frame b{color:var(--teal-dark)}
+.chk{list-style:none;padding:0;margin:10px 0}
+.chk li{border:2px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0;font-weight:600;background:var(--surface);cursor:pointer;text-align:left;width:100%;display:block;font-size:16px;color:var(--ink)}
+.chk li.done{border-color:var(--good);background:#e6f6ec;color:#0d5c31}
+@media (prefers-color-scheme: dark){.chk li.done{background:#123c24;color:#b9f0cd}}
+.revitem{border:2px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0;background:var(--surface)}
+.revitem b{display:block}
+.revitem .rs{color:var(--muted);font-size:14.5px;display:block}
+.modal{position:fixed;inset:0;background:rgba(5,30,25,.55);z-index:70;display:flex;align-items:center;justify-content:center;padding:16px}
+.mbox{background:var(--surface);border-radius:18px;padding:22px;max-width:420px;width:100%;box-shadow:var(--shadow)}
+.timer{font-family:"Space Grotesk";font-weight:700;font-size:20px;color:var(--teal-dark)}
+.dictrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.sentrow{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+.sentrow button{border:2px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-weight:700;color:var(--ink)}
+audio{width:100%;margin-top:10px}
+@media(max-width:560px){
+  body{font-size:16px}
+  .grid{grid-template-columns:1fr 1fr}.card{padding:14px}.card h3{font-size:16.5px}
+  /* Compact home header so "Tiếp tục học" + its button sit in the first screen */
+  .hero{padding:12px 0 10px}
+  .hero::after{font-size:84px;top:-18px;right:-4px}
+  .hero .wrap{padding:0 12px 2px}
+  .hero h1{font-size:25px;line-height:1.08;margin:4px 0 5px}
+  .hero p{font-size:13.5px;line-height:1.42}
+  .tag{font-size:11px;padding:4px 9px;line-height:1.3}
+  .dedicate{margin-top:8px;padding:8px 10px;font-size:13px;line-height:1.42;border-radius:12px}
+  .wrap{padding:0 12px 40px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+  .stat{padding:7px 10px;font-size:13px;line-height:1.25;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:40px}
+  .stat span{font-size:17px;line-height:1}
+  #continuePanel{padding:12px;margin-bottom:10px!important}
+  #continuePanel .bigbtn,#continuePanel .ghost{padding:9px 14px;font-size:15px;min-height:44px}
+  .panel.controls{padding:12px}
+  .tabs{margin:12px 0 10px;padding:6px 0}
+  .tabs button{padding:8px 13px;font-size:14.5px}
+  h2.sec{font-size:21px;margin:16px 0 4px}
+}
+@media(max-width:560px) and (max-height:700px){
+  .hero p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .dedicate{font-size:12.5px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">MÓN QUÀ HỌC TẬP • LỚP 9 • CHƯƠNG TRÌNH GDPT 2018</span>
+    <h1>Tiếng Anh Lớp 9<br>Cùng Bác Hạnh</h1>
+    <p>Học bám sát 12 Unit của sách <b>Global Success 9</b> — đủ Từ vựng · Ngữ pháp · Nghe · Nói · Đọc · Viết — ôn lặp lại theo lịch 1–3–7–14 ngày để nhớ lâu, và vươn xa hơn với khu luyện <b>IELTS &amp; TOEFL</b> cùng phòng <b>Ôn thi vào lớp 10</b>. Giáo viên ảo đọc mẫu miễn phí ngay trên máy, không cần tài khoản.</p>
+    <div class="dedicate">💌 <b>Lời tặng của Bác Hạnh:</b> “Bác là bác sĩ đã nghỉ hưu. Bác làm ứng dụng này tặng các cháu học sinh lớp 9 — mong các cháu học tiếng Anh thật vui, thật chắc, để mai này mở cánh cửa ra thế giới. Cứ học chậm mà chắc, mỗi ngày một chút nhé!”</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat">⭐ Điểm của em: <span id="stPoints">0</span></div>
+    <div class="stat">🏅 Huy hiệu: <span id="stBadges">0/6</span></div>
+    <div class="stat">✅ Unit đã xong: <span id="stUnits">0/12</span></div>
+    <div class="stat">🔥 Chuỗi ngày học: <span id="stStreak">0</span></div>
+  </div>
+
+  <div class="panel" id="continuePanel" style="margin-bottom:16px"></div>
+
+  <div class="panel controls" aria-label="Điều khiển giáo viên ảo">
+    <label for="voiceSel">🎙️ Giọng giáo viên:</label>
+    <select id="voiceSel">
+      <option value="female">Cô giáo (giọng nữ)</option>
+      <option value="male">Thầy giáo (giọng nam)</option>
+    </select>
+    <label>Tốc độ đọc:</label>
+    <div class="seg" role="group" aria-label="Tốc độ đọc">
+      <button id="spdSlow" type="button">🐢 Chậm</button>
+      <button id="spdNorm" type="button" class="on">▶ Vừa</button>
+    </div>
+    <button class="ghost" id="testVoice" type="button">🔊 Nghe thử giọng</button>
+  </div>
+
+  <nav class="tabs" aria-label="Điều hướng chính">
+    <button type="button" data-tab="home" class="on">🏠 12 Unit lớp 9</button>
+    <button type="button" data-tab="exam">🌍 Khu IELTS &amp; TOEFL</button>
+    <button type="button" data-tab="entrance">🎓 Ôn thi vào 10</button>
+    <button type="button" data-tab="progress">🏆 Tiến độ &amp; ôn tập</button>
+    <button type="button" data-tab="guide">📱 Hướng dẫn dùng</button>
+  </nav>
+
+  <!-- HOME -->
+  <section id="view-home">
+    <h2 class="sec">Chọn một Unit để bắt đầu học</h2>
+    <p class="sub">Mỗi Unit gồm 6 phần: Từ vựng (thẻ ghi nhớ + kiểm tra nhớ từ) · Ngữ pháp có bài giảng · Nghe (kèm nghe chép) · Đọc · Nói (có ghi âm nghe lại) · Viết (có câu khung, tự sửa theo danh mục). Hoàn thành cả 6 phần để đánh dấu Unit đã xong.</p>
+    <div class="grid" id="unitGrid"></div>
+  </section>
+
+  <!-- LESSON -->
+  <section id="view-lesson" class="hidden">
+    <button class="backbtn" id="backHome" type="button">← Về danh sách Unit</button>
+    <div class="lesson" id="lessonBody"></div>
+  </section>
+
+  <!-- REVIEW SESSION -->
+  <section id="view-review" class="hidden">
+    <button class="backbtn" id="backFromReview" type="button">← Quay lại</button>
+    <h2 class="sec">🔁 Ôn tập hôm nay</h2>
+    <p class="sub">Đây là các thẻ từ đã đến lịch ôn (sau 1, 3, 7, 14 ngày). Nhìn mặt tiếng Anh, tự nhớ nghĩa rồi mới lật thẻ. Bấm “Đã nhớ” để giãn lịch ôn ra, “Chưa nhớ” để ôn lại sớm hơn.</p>
+    <div class="panel" id="reviewBody"></div>
+  </section>
+
+  <!-- PLACEMENT -->
+  <section id="view-place" class="hidden">
+    <button class="backbtn" id="backFromPlace" type="button">← Quay lại</button>
+    <h2 class="sec">🧭 Kiểm tra đầu vào (10 câu)</h2>
+    <p class="sub">Làm thử 10 câu từ dễ đến khó để ứng dụng gợi ý điểm bắt đầu phù hợp với em. Mỗi câu chỉ chọn một lần — cứ bình tĩnh làm theo sức mình.</p>
+    <div class="panel" id="placeBody"></div>
+  </section>
+
+  <!-- EXAM ZONE -->
+  <section id="view-exam" class="hidden">
+    <h2 class="sec">🌍 Khu nâng cao IELTS &amp; TOEFL — lộ trình theo kỹ năng</h2>
+    <p class="sub">Bài tập <b>mô phỏng đúng định dạng</b> IELTS và TOEFL (nội dung tự biên soạn, không phải đề thi thật). Học theo lộ trình: <b>1. Đọc → 2. Nghe → 3. Nói → 4. Viết → 5. Từ vựng TOEFL</b>. Mỗi bài có mẹo làm bài và đồng hồ bấm giờ như phòng thi. Đúng ngay lần đầu <b>+10 điểm</b>, đúng khi làm lại <b>+5 điểm</b>.</p>
+    <div id="examBody"></div>
+  </section>
+
+  <!-- ENTRANCE EXAM -->
+  <section id="view-entrance" class="hidden">
+    <h2 class="sec">🎓 Phòng luyện Ôn thi vào lớp 10</h2>
+    <p class="sub">Luyện đúng các dạng bài thường gặp trong đề thi tuyển sinh vào 10 môn Tiếng Anh: phát âm &amp; trọng âm, dạng từ, đọc điền khuyết, viết lại câu và tìm lỗi sai. Sai thì xem giải thích rồi làm lại — đúng khi làm lại vẫn được <b>+5 điểm</b>.</p>
+    <div id="entranceBody"></div>
+  </section>
+
+  <!-- PROGRESS -->
+  <section id="view-progress" class="hidden">
+    <h2 class="sec">🏆 Tiến độ của em</h2>
+    <p class="sub">Tiến độ được lưu ngay trên máy của em (điện thoại/máy tính đang dùng) — không cần đăng nhập, không ai thu thập dữ liệu.</p>
+    <div class="panel">
+      <p style="margin-top:0"><b>Tổng điểm:</b> <span id="pgPoints">0</span> điểm &nbsp;•&nbsp; <b>Unit hoàn thành:</b> <span id="pgUnits">0</span>/12 &nbsp;•&nbsp; <b>Chuỗi ngày học:</b> <span id="pgStreak">0</span> ngày</p>
+      <div class="progressbar"><i id="pgBar"></i></div>
+      <p style="margin:14px 0 4px"><b>Mục tiêu hôm nay:</b> học <span id="pgGoalMin">0</span>/15 phút</p>
+      <div class="progressbar"><i id="pgGoalBar"></i></div>
+      <div id="pgPlace" style="margin-top:14px"></div>
+      <h3 style="margin:18px 0 10px">Huy hiệu của em</h3>
+      <div class="badgegrid" id="badgeGrid"></div>
+      <h3 style="margin:22px 0 6px">📝 Danh sách “Cần ôn lại”</h3>
+      <p class="sub" style="margin-bottom:6px">Những câu và từ em từng làm sai được gom vào đây. Ôn xong câu nào, bấm “Đã ôn xong” để bỏ ra khỏi danh sách.</p>
+      <div id="reviewList"></div>
+      <p style="margin-top:18px"><button class="ghost" id="resetBtn" type="button">↺ Học lại từ đầu (xóa tiến độ)</button></p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="view-guide" class="hidden">
+    <h2 class="sec">📱 Hướng dẫn dùng &amp; chia sẻ</h2>
+    <div class="panel">
+      <h3 style="margin-top:0">Cách học hiệu quả (mỗi ngày 15 phút)</h3>
+      <ol>
+        <li>Mở mục <b>“Tiếp tục học”</b> ở trang chủ: ôn các thẻ đến hạn trước, rồi học Unit đang dở.</li>
+        <li><b>Từ vựng:</b> xem danh sách và nghe phát âm → lật thẻ ghi nhớ → làm bài <b>Kiểm tra nhớ từ</b>. Từ sai sẽ tự vào danh sách “Cần ôn lại” và lịch ôn 1–3–7–14 ngày.</li>
+        <li><b>Ngữ pháp:</b> đọc công thức và ví dụ trước, rồi làm bài tập — sai thì đọc giải thích và làm lại.</li>
+        <li><b>Nghe:</b> nghe cả bài, nghe từng câu, rồi thử <b>nghe chép</b> điền từ còn thiếu.</li>
+        <li><b>Nói:</b> nghe câu mẫu, đọc theo, rồi <b>ghi âm giọng của mình</b> để nghe lại và so sánh.</li>
+        <li><b>Viết:</b> chọn câu khung theo sức (yếu – trung bình – khá), viết nháp (tự lưu trên máy), xem bài mẫu rồi tự sửa theo danh mục kiểm tra.</li>
+      </ol>
+      <p>
+        <button class="bigbtn" id="btnInstall" type="button">📲 Cách cài ứng dụng vào màn hình chính</button>
+        <button class="ghost" id="btnShare" type="button">🔗 Cách chia sẻ cho bạn bè</button>
+      </p>
+      <div id="installBox" class="model hidden">
+        <b>Cài như một ứng dụng (miễn phí, không cần cửa hàng ứng dụng):</b>
+        <ul style="margin:6px 0">
+          <li><b>Điện thoại Android (Chrome):</b> bấm nút ⋮ ở góc phải trên → <span class="kbd">Thêm vào màn hình chính</span> (hoặc “Cài đặt ứng dụng”).</li>
+          <li><b>iPhone (Safari):</b> bấm nút Chia sẻ ⬆ ở dưới màn hình → <span class="kbd">Thêm vào MH chính</span>.</li>
+          <li><b>Máy tính (Chrome/Edge):</b> bấm biểu tượng cài đặt ở cuối thanh địa chỉ → “Cài đặt”.</li>
+        </ul>
+        Sau khi cài, bấm biểu tượng trên màn hình chính là vào học ngay.
+      </div>
+      <div id="shareBox" class="model hidden">
+        <b>Chia sẻ cho bạn bè, người thân:</b>
+        <ul style="margin:6px 0">
+          <li>Mở trang này trong trình duyệt, bấm nút <b>Chia sẻ</b> của trình duyệt (hoặc sao chép đường link trên thanh địa chỉ) rồi gửi qua Zalo/Messenger.</li>
+          <li>Bạn nhận được chỉ cần bấm vào link là học ngay trên wifi hoặc 5G, không cần cài đặt, không cần tài khoản.</li>
+          <li>Mỗi người học trên máy của mình nên điểm và tiến độ của ai người nấy giữ — không lo lẫn lộn.</li>
+        </ul>
+      </div>
+      <h3>Lưu ý về giọng đọc và ghi âm</h3>
+      <p>Giáo viên ảo dùng giọng có sẵn trong trình duyệt của máy em (miễn phí, không cần khóa API). Chất lượng giọng tùy thuộc vào thiết bị; nên dùng Chrome để có giọng tiếng Anh rõ nhất. Nếu máy không có giọng tiếng Anh, hãy vào cài đặt giọng nói của máy và tải thêm giọng English (US/UK). Phần ghi âm và nhận diện giọng nói chỉ chạy trên máy của em khi em cho phép — bản ghi không được gửi đi đâu cả.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>Tiếng Anh Lớp 9 Cùng Bác Hạnh</b> — Nội dung bài học được <b>tự biên soạn</b> bám theo chủ đề, từ vựng và điểm ngữ pháp của chương trình Tiếng Anh 9 (Global Success, GDPT 2018); không sao chép nguyên văn sách giáo khoa hay đề thi IELTS/TOEFL thật. Bài tập khu nâng cao và phòng ôn thi chỉ mô phỏng định dạng để luyện tập.</p>
+    <p>Ứng dụng miễn phí, dành tặng học sinh, gia đình và cộng đồng — món quà của <b>Bác Nguyễn Xuân Hạnh</b> (bác sĩ nghỉ hưu, Hà Nội). Chúc các cháu học giỏi, khỏe mạnh và tự tin! 🌻</p>
+  </footer>
+</div>
+
+<div id="toast" class="toast hidden" role="status"></div>
+
+<div id="confirmModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="cmTitle">
+  <div class="mbox">
+    <h3 id="cmTitle" style="margin-top:0">Xóa toàn bộ tiến độ?</h3>
+    <p>Điểm số, Unit đã học, thẻ ghi nhớ và danh sách ôn tập sẽ bị xóa hết và <b>không khôi phục được</b>. Em có chắc chắn muốn học lại từ đầu không?</p>
+    <p style="display:flex;gap:10px;flex-wrap:wrap">
+      <button class="bigbtn rec" id="cmYes" type="button">Xóa hết, học lại từ đầu</button>
+      <button class="ghost" id="cmNo" type="button">Không, giữ lại</button>
+    </p>
+  </div>
+</div>
+
+<script>
+/* ============ DATA — all passages & exercises are original ============ */
+var UNITS = [
+{ id:1, en:"Local Community", vi:"Cộng đồng địa phương", gram:"Question words before to-infinitive • Phrasal verbs",
+  vocab:[["community helper","/kəˈmjuːnəti ˈhelpə/","người phục vụ cộng đồng","The community helpers in our ward clean the streets every morning."],["handicraft","/ˈhændikrɑːft/","đồ thủ công","This handicraft shop sells bags made by local women."],["pottery","/ˈpɒtəri/","đồ gốm","She bought a beautiful pottery vase in Bat Trang."],["artisan","/ˌɑːtɪˈzæn/","nghệ nhân, thợ thủ công","The artisan spent two days making one clay pot."],["preserve","/prɪˈzɜːv/","gìn giữ, bảo tồn","We must preserve the old temples in our village."],["fragrance","/ˈfreɪɡrəns/","hương thơm","The fragrance of jasmine fills the garden in the evening."],["workshop","/ˈwɜːkʃɒp/","xưởng, buổi thực hành","Our class joined a pottery workshop last Sunday."],["attraction","/əˈtrækʃn/","điểm thu hút, thắng cảnh","The ancient tower is the town's main attraction."]],
+  listen:{script:"Welcome to Bat Trang pottery village. Our guide, Mrs Lan, has made pottery for thirty years. First, visitors watch the artisans shape the clay. Then, they can try making a small cup themselves. The workshop opens at eight in the morning and closes at five thirty. Please remember: do not touch the hot kiln, and keep your hands clean before painting your cup.",
+    qs:[["What time does the workshop close?",["4:30 p.m.","5:30 p.m.","6:30 p.m."],1,"Bài nghe nói: 'closes at five thirty' — đóng cửa lúc 5 giờ 30 chiều."],["What can visitors try to make?",["A small cup","A large vase","A clay lamp"],0,"'they can try making a small cup themselves' — du khách tự làm một chiếc cốc nhỏ."],["What must visitors NOT touch?",["The paint brushes","The hot kiln","The clay"],1,"'do not touch the hot kiln' — không được chạm vào lò nung đang nóng."]]},
+  read:{title:"The Village Clean-Up Team", text:"Every Saturday morning, a group of teenagers in Hoa Binh village meets at the community house at 6 a.m. They are the Village Clean-Up Team. Wearing gloves and carrying big bags, they collect litter along the river and around the market. At first, only five students joined. Now the team has more than forty members, including some parents. 'We want our children to grow up in a clean and beautiful place,' says Mr Tuan, a team leader. The team also plants flowers near the school gate and teaches younger children how to sort rubbish. Thanks to their work, the village won a 'Green Village' prize last year.",
+    qs:[["When does the team meet?",["Every Sunday evening","Every Saturday morning","Every Friday afternoon"],1,"Câu đầu bài đọc: 'Every Saturday morning' — sáng thứ Bảy hằng tuần."],["How many members does the team have now?",["Five","About twenty","More than forty"],2,"'Now the team has more than forty members' — hơn 40 thành viên (lúc đầu chỉ có 5)."],["What prize did the village win?",["Green Village","Cleanest Market","Best School"],0,"Cuối bài: ngôi làng đoạt giải 'Green Village' — Làng Xanh."]]},
+  speak:[["What do community helpers do in your area?","Community helpers like firefighters, doctors and police officers keep our area safe and healthy."],["Tell me about a famous handicraft from your hometown.","My hometown is famous for silk weaving. Artisans make beautiful scarves by hand."]],
+  write:{prompt:"Write a short paragraph (60–80 words) introducing a special place or product in your local community.", model:"I would like to introduce Van Phuc silk village in Ha Noi. It is famous for its soft and shiny silk. Skilled artisans weave scarves, dresses and ties by hand. Visitors can watch them work and buy lovely gifts for their families. I am proud of this traditional craft in my community.", tips:"Mở đầu bằng câu giới thiệu nơi/sản phẩm → nêu điểm nổi tiếng → hoạt động du khách có thể làm → kết bằng cảm nghĩ của em.",
+    frames:["My community is famous for ___.","___ is a special product of my hometown because local artisans make it carefully by hand.","What makes ___ special is that visitors can watch artisans at work and try making it themselves, so the craft is preserved for the future."]}},
+
+{ id:2, en:"City Life", vi:"Cuộc sống thành phố", gram:"Double comparatives • Phrasal verbs",
+  vocab:[["congested","/kənˈdʒestɪd/","tắc nghẽn (giao thông)","The road to school is congested every morning."],["downtown","/ˌdaʊnˈtaʊn/","khu trung tâm thành phố","They work in a tall office building downtown."],["public transport","/ˈpʌblɪk ˈtrænspɔːt/","phương tiện công cộng","Students get a discount on public transport."],["skyscraper","/ˈskaɪskreɪpə/","tòa nhà chọc trời","That skyscraper has more than sixty floors."],["reliable","/rɪˈlaɪəbl/","đáng tin cậy","The bus service in this city is fast and reliable."],["amenities","/əˈmiːnətiz/","tiện ích","The new flat is near many amenities like parks and shops."],["rush hour","/ˈrʌʃ aʊə/","giờ cao điểm","Try to avoid travelling during the rush hour."],["neighbourhood","/ˈneɪbəhʊd/","khu dân cư, khu phố","Our neighbourhood is quiet and friendly."]],
+  listen:{script:"City News: The new metro line will open next month. Trains will run from 5 a.m. to 11 p.m. every day. A single ticket costs fifteen thousand dong, and students get a thirty percent discount. City leaders hope the metro will reduce traffic jams during rush hour. However, some bus routes will change, so passengers should check the new map carefully.",
+    qs:[["When will the metro open?",["This week","Next month","Next year"],1,"'The new metro line will open next month' — tháng sau."],["How much discount do students get?",["15%","20%","30%"],2,"'students get a thirty percent discount' — học sinh được giảm 30%."],["Why should passengers check the new map?",["Ticket prices will rise","Some bus routes will change","Trains will run later"],1,"'some bus routes will change' — một số tuyến xe buýt sẽ thay đổi."]]},
+  read:{title:"Greener, Quieter Streets", text:"Many big cities are trying to make their streets greener and quieter. One simple idea is to plant more trees along the roads. Trees give shade, clean the air, and make people feel relaxed. Another idea is 'car-free Sundays': on the last Sunday of every month, some streets close to cars so families can walk, cycle and play safely. Shop owners first worried about losing customers, but in fact more people visit the area on those days. The busier the streets are with walkers, the happier the shops become. City life can be fast, but small changes can make it healthier for everyone.",
+    qs:[["What happens on 'car-free Sundays'?",["Shops close all day","Some streets close to cars","Buses run for free"],1,"'some streets close to cars so families can walk, cycle and play safely'."],["How did shop owners feel at first?",["Excited","Worried","Angry"],1,"'Shop owners first worried about losing customers' — ban đầu họ lo lắng."],["What is the main idea of the text?",["Cities should ban all cars","Small changes can make city life healthier","Trees are expensive to plant"],1,"Câu cuối bài tóm ý chính: 'small changes can make it healthier for everyone'."]]},
+  speak:[["What is the biggest problem in your city?","I think traffic jams are the biggest problem. The streets get more and more congested during rush hour."],["How can we make city life better?","We can use public transport more often and plant more trees to keep the air clean."]],
+  write:{prompt:"Write a paragraph (60–80 words) about one problem in your city or town and suggest a solution.", model:"Traffic jams are a serious problem in my city. Every morning, the streets near my school are very congested, so many students arrive late. I think the city should build more bus lanes and encourage people to use public transport. If more people travel by bus, the roads will become less crowded and the air will be cleaner.", tips:"Nêu vấn đề → hậu quả → giải pháp (should + V) → kết quả mong đợi nếu làm theo.",
+    frames:["The biggest problem in my city is ___.","___ is a serious problem because ___ happens every day, so people feel ___.","The more people use public transport, the cleaner and less congested our streets will become, so the city should ___ as soon as possible."]}},
+
+{ id:3, en:"Healthy Living for Teens", vi:"Lối sống lành mạnh cho tuổi teen", gram:"Modal verbs in first conditional sentences",
+  vocab:[["balanced diet","/ˈbælənst ˈdaɪət/","chế độ ăn cân bằng","A balanced diet includes rice, fish, vegetables and fruit."],["stress","/stres/","căng thẳng","Too much homework can cause stress for students."],["deadline","/ˈdedlaɪn/","hạn chót","I must finish this essay before the deadline."],["physical activity","/ˈfɪzɪkl ækˈtɪvəti/","hoạt động thể chất","Daily physical activity keeps your body strong."],["well-balanced","/ˌwel ˈbælənst/","cân bằng tốt","A well-balanced day includes study, rest and play."],["concentrate","/ˈkɒnsntreɪt/","tập trung","It is hard to concentrate when the room is noisy."],["take up","/teɪk ʌp/","bắt đầu (một thói quen/sở thích)","I want to take up swimming this summer."],["due date","/djuː deɪt/","ngày đến hạn","The due date for the school project is next Monday."]],
+  listen:{script:"Hello, this is Doctor Mai from the school health club. Teenagers need at least eight hours of sleep every night. If you stay up late playing games, you will feel tired and cannot concentrate in class. You should also do physical activity for about sixty minutes a day: walking, cycling or playing sports all count. And remember, if you feel stressed about homework, you must talk to a teacher or your parents. Asking for help is a strong thing to do.",
+    qs:[["How many hours of sleep do teenagers need?",["At least six","At least eight","At least ten"],1,"'Teenagers need at least eight hours of sleep' — ít nhất 8 tiếng."],["How long should teens be active each day?",["About 30 minutes","About 60 minutes","About 90 minutes"],1,"'physical activity for about sixty minutes a day' — khoảng 60 phút."],["What should a stressed student do?",["Stay up later","Keep it secret","Talk to a teacher or parents"],2,"'you must talk to a teacher or your parents' khi thấy căng thẳng."]]},
+  read:{title:"Nam's Well-Balanced Week", text:"Nam is a Grade 9 student who used to feel tired all the time. He stayed up late, skipped breakfast and spent hours on his phone. Last month, he decided to change. Now Nam goes to bed at 10 p.m. and gets up at 5:45 a.m. He eats a healthy breakfast with eggs and milk, then cycles to school. In the afternoon, he studies for two hours, takes a short break, and plays badminton with friends. On Sundays, he helps his mother cook and plans his homework for the week. 'If I manage my time well,' Nam says, 'I will have time for both study and fun.' His grades are improving, and he feels much more energetic.",
+    qs:[["What bad habit did Nam use to have?",["Playing too much sport","Skipping breakfast","Sleeping too much"],1,"Nam trước đây 'skipped breakfast' — bỏ bữa sáng (và thức khuya, dùng điện thoại nhiều)."],["What does Nam do on Sundays?",["Plays games all day","Helps his mother and plans homework","Visits his grandparents"],1,"'On Sundays, he helps his mother cook and plans his homework'."],["How does Nam feel now?",["More tired","More energetic","Bored"],1,"Cuối bài: 'he feels much more energetic' — tràn đầy năng lượng hơn."]]},
+  speak:[["What do you do to stay healthy?","I go to bed early, eat lots of vegetables and play football three times a week to stay healthy."],["What will happen if you don't sleep enough?","If I don't sleep enough, I will feel sleepy and I won't be able to concentrate in class."]],
+  write:{prompt:"Write a paragraph (60–80 words) giving advice to a friend who feels stressed before exams.", model:"Dear Minh, I know you feel stressed because the exams are coming. If you study for long hours without rest, you will get more tired. You should make a clear study plan and take a ten-minute break every hour. You must also sleep at least eight hours a night. If you follow this advice, you will feel calmer and remember lessons better. Good luck!", tips:"Dùng If + hiện tại đơn, will/must/should + V để đưa lời khuyên như cấu trúc ngữ pháp của Unit.",
+    frames:["If you feel stressed, you should ___.","Dear ___, I know you feel stressed. If you ___ without rest, you will ___, so you should ___ every day.","If you make a clear study plan, sleep at least eight hours and take short breaks, you will feel calmer and remember your lessons much better."]}},
+
+{ id:4, en:"Remembering the Past", vi:"Nhớ về quá khứ", gram:"Past continuous • Wish + past simple",
+  vocab:[["tradition","/trəˈdɪʃn/","truyền thống","Eating banh chung at Tet is a long tradition in Viet Nam."],["heritage","/ˈherɪtɪdʒ/","di sản","Hue is famous for its rich cultural heritage."],["ancestor","/ˈænsestə/","tổ tiên","At Tet, families burn incense to remember their ancestors."],["generation","/ˌdʒenəˈreɪʃn/","thế hệ","This folk song is loved by every generation in the village."],["worship","/ˈwɜːʃɪp/","thờ cúng","Many Vietnamese families worship their ancestors at home."],["custom","/ˈkʌstəm/","phong tục","Giving lucky money to children at Tet is a popular custom."],["ancient","/ˈeɪnʃənt/","cổ, xưa","The ancient citadel attracts thousands of tourists."],["monument","/ˈmɒnjumənt/","đài tưởng niệm, di tích","The monument was built to honour brave soldiers."]],
+  listen:{script:"Grandma is telling a story. 'When I was your age, there was no electricity in our village. While my mother was cooking dinner over a fire, I was doing my homework by oil lamp. We didn't have phones, so if we wanted to talk to friends, we walked to their houses. Life was hard, but neighbours helped each other a lot.'",
+    qs:[["How did Grandma do her homework?",["By electric light","By oil lamp","Under a street lamp"],1,"'I was doing my homework by oil lamp' — học bài dưới đèn dầu."],["What was her mother doing while she studied?",["Cooking dinner","Washing clothes","Teaching class"],0,"'While my mother was cooking dinner over a fire…' — mẹ đang nấu cơm."],["How did people talk to friends?",["They phoned them","They walked to their houses","They sent letters only"],1,"Không có điện thoại nên 'we walked to their houses' — đi bộ đến nhà bạn."]]},
+  read:{title:"Keeping a Family Recipe Alive", text:"In many English families, old recipe books are passed from grandparents to grandchildren. Mrs Baker, who is 82, still cooks her grandmother's apple pie every Sunday. 'While the pie is baking, the whole house smells wonderful,' she says. Her granddaughter Emma is learning the recipe step by step and writes down every secret in a notebook. Food is not just food: it carries memories, stories and love. When families cook traditional dishes together, they keep their heritage alive for the next generation.",
+    qs:[["How often does Mrs Baker cook the pie?",["Every day","Every Sunday","Every month"],1,"'still cooks her grandmother's apple pie every Sunday'."],["What does Emma write in her notebook?",["Shopping lists","Every secret of the recipe","Family photos"],1,"Emma 'writes down every secret in a notebook' — ghi mọi bí quyết của công thức."],["According to the text, food carries…",["only taste","memories, stories and love","too much sugar"],1,"'it carries memories, stories and love' — món ăn mang theo kỷ niệm, câu chuyện và tình yêu."]]},
+  speak:[["What did your grandparents use to do in the past?","My grandparents used to work in the rice fields and travel everywhere by bicycle."],["What do you wish you could do?","I wish I could visit my hometown more often and listen to my grandfather's stories."]],
+  write:{prompt:"Write a paragraph (60–80 words) about a traditional Vietnamese dish your family loves.", model:"My family loves pho, a traditional Vietnamese noodle soup. My grandmother makes it every Sunday morning. While the beef broth is cooking slowly, she prepares fresh herbs and rice noodles. The whole family sits together and enjoys the hot, fragrant soup. I wish I could cook pho as well as my grandmother one day.", tips:"Giới thiệu món ăn → ai nấu, nấu khi nào → dùng quá khứ tiếp diễn (while… was cooking) → cảm nghĩ.",
+    frames:["My family loves ___, a traditional dish.","While my grandmother was cooking ___, I was ___ and the whole house smelled wonderful.","I wish I could cook ___ as well as my grandmother, because this dish carries the memories of many generations in my family."]}},
+
+{ id:5, en:"Our Experiences", vi:"Những trải nghiệm của chúng ta", gram:"Present perfect",
+  vocab:[["experience","/ɪkˈspɪəriəns/","trải nghiệm, kinh nghiệm","Travelling alone was a great experience for me."],["memorable","/ˈmemrəbl/","đáng nhớ","Our school trip to Hue was truly memorable."],["challenging","/ˈtʃælɪndʒɪŋ/","đầy thử thách","Climbing the mountain was challenging but fun."],["volunteer","/ˌvɒlənˈtɪə/","tình nguyện viên; tình nguyện","She works as a volunteer at the local hospital."],["explore","/ɪkˈsplɔː/","khám phá","We explored the old town on foot all morning."],["confident","/ˈkɒnfɪdənt/","tự tin","Practising every day made him more confident."],["opportunity","/ˌɒpəˈtjuːnəti/","cơ hội","The summer course gave me an opportunity to speak English."],["journey","/ˈdʒɜːni/","hành trình","The journey by train to Da Nang took six hours."]],
+  listen:{script:"Interviewer: Have you ever joined a summer course, Linh? Linh: Yes, I have. Last July I took a two-week swimming course. At first I was afraid of deep water, but my coach was patient. I have practised every weekend since then. Interviewer: Have you won any competitions yet? Linh: Not yet, but I have made many new friends, and that is the best prize.",
+    qs:[["What course did Linh take?",["A cooking course","A swimming course","An art course"],1,"'I took a two-week swimming course' — khóa học bơi hai tuần."],["How long was the course?",["One week","Two weeks","One month"],1,"'a two-week swimming course' — khóa học kéo dài hai tuần."],["Has Linh won a competition?",["Yes, twice","Not yet","Yes, last week"],1,"Linh trả lời 'Not yet' — chưa thắng cuộc thi nào, nhưng có nhiều bạn mới."]]},
+  read:{title:"Three Unforgettable Summer Courses", text:"Last summer, three friends tried three different courses. Hoa joined an English speaking camp. She has become more confident since then, and she has given two short speeches in English. Tuan took a robot-building course. He had never touched a robot before, but by the end of the course he had built a small car that could follow a black line. Mai chose a traditional dance class. She has performed on stage three times this year. All three agree: trying something new is scary at first, but the experience is always worth it.",
+    qs:[["What has Hoa become since the camp?",["More confident","More tired","More quiet"],0,"'She has become more confident since then' — Hoa tự tin hơn."],["What did Tuan build?",["A flying drone","A car that follows a black line","A robot arm"],1,"Tuấn 'had built a small car that could follow a black line'."],["How many times has Mai performed this year?",["Once","Twice","Three times"],2,"'She has performed on stage three times this year' — ba lần."]]},
+  speak:[["Have you ever tried something new and difficult?","Yes, I have. I have learned to ride a bicycle by myself, and it was challenging but exciting."],["What is the most memorable experience you have had?","The most memorable experience I have had is a school trip to Da Lat with my classmates."]],
+  write:{prompt:"Write a paragraph (60–80 words) about an experience you have had that you will never forget.", model:"I have had many experiences, but I will never forget my first volunteer day at a children's home. We played games, read stories and gave the children small gifts. I have joined the volunteer club twice since then. The smiles of the children made me feel happy and useful. I hope I can help more people in the future.", tips:"Dùng hiện tại hoàn thành (have/has + V3) để kể trải nghiệm: have joined, have learned, have never…",
+    frames:["I have ___ once, and it was unforgettable.","I have had many experiences, but I will never forget ___ because I have learned ___ from it.","Since that day, I have ___ twice, and I have become more confident than ever before."]}},
+
+{ id:6, en:"Vietnamese Lifestyle: Then and Now", vi:"Lối sống Việt Nam: xưa và nay", gram:"Verbs + to-infinitive • Verbs + V-ing",
+  vocab:[["lifestyle","/ˈlaɪfstaɪl/","lối sống","A healthy lifestyle helps people live longer and happier."],["extended family","/ɪkˈstendɪd ˈfæməli/","gia đình nhiều thế hệ sống chung","In the past, most Vietnamese lived in an extended family."],["nuclear family","/ˈnjuːkliə ˈfæməli/","gia đình hạt nhân (cha mẹ và con)","A nuclear family usually has only parents and their children."],["privacy","/ˈprɪvəsi/","sự riêng tư","Teenagers today want more privacy than before."],["pursue","/pəˈsjuː/","theo đuổi","Young people move to big cities to pursue their dreams."],["generation gap","/ˌdʒenəˈreɪʃn ɡæp/","khoảng cách thế hệ","Music is one cause of the generation gap in my family."],["facility","/fəˈsɪləti/","cơ sở vật chất, tiện ích","Modern houses have better facilities than old ones."],["household","/ˈhaʊshəʊld/","hộ gia đình","Each household in the village grows its own vegetables."]],
+  listen:{script:"Good morning, class. Today we compare family life then and now. Fifty years ago, three or four generations often lived in one house. Children shared everything and grandparents told stories every night. Nowadays, many families are smaller. Parents work far from home, and children spend more time online. However, one thing has not changed: Vietnamese families still return home for Tet, wherever they live.",
+    qs:[["How many generations often lived in one house fifty years ago?",["Only one","Three or four","Six or seven"],1,"'three or four generations often lived in one house'."],["What do many children spend more time doing nowadays?",["Telling stories","Working in fields","Spending time online"],2,"'children spend more time online' — trẻ em ngày nay dành nhiều thời gian trên mạng."],["What has NOT changed?",["Family size","Families return home for Tet","Parents' jobs"],1,"'Vietnamese families still return home for Tet' — phong tục về quê ăn Tết không đổi."]]},
+  read:{title:"My Grandmother's Kitchen, My Mother's Kitchen", text:"My grandmother's kitchen was the heart of her house. There was a wood stove in the corner, and the whole family cooked together. Meals took hours to prepare, but nobody was in a hurry. My mother's kitchen today is very different. It has a gas cooker, a fridge and a rice cooker that finishes in twenty minutes. We eat faster now, and sometimes each person eats at a different time. Still, on Sunday evenings, my mother turns off all the phones, cooks my grandmother's recipes, and the whole family sits down together — just like in the old days.",
+    qs:[["What was in the corner of Grandmother's kitchen?",["A fridge","A wood stove","A rice cooker"],1,"'There was a wood stove in the corner' — bếp củi ở góc bếp."],["How is Mother's kitchen different?",["It has modern electric tools","It is bigger","It has no stove"],0,"Bếp của mẹ có 'a gas cooker, a fridge and a rice cooker' — đồ dùng hiện đại."],["What does Mother do on Sunday evenings?",["Orders food online","Turns off the phones and cooks Grandmother's recipes","Eats alone"],1,"'my mother turns off all the phones, cooks my grandmother's recipes' mỗi tối Chủ nhật."]]},
+  speak:[["How did people in your family live in the past?","In the past, my grandparents lived in a small house with their parents and worked on the farm all day."],["What is one good thing about modern family life?","Modern life gives children more chances to study, and families can talk every day by video call."]],
+  write:{prompt:"Write a paragraph (60–80 words) comparing family life in the past and now.", model:"Family life has changed a lot. In the past, my grandparents lived in an extended family and shared one small house. They worked hard, but they had dinner together every night. Nowadays, my family is a small nuclear family. We have modern facilities and more privacy, but we are busier. I think both lifestyles have good points, and families should keep the warm traditions of the past.", tips:"Mở đầu nêu sự thay đổi → quá khứ (In the past…) → hiện tại (Nowadays…) → nhận xét của em.",
+    frames:["In the past, my family ___, but nowadays we ___.","Family life has changed a lot: people used to ___ together, while today they prefer to ___.","Although modern families enjoy more privacy and better facilities, they should keep warm traditions like having dinner together."]}},
+
+{ id:7, en:"Natural Wonders of the World", vi:"Kỳ quan thiên nhiên thế giới", gram:"Reported speech: Yes/No questions",
+  vocab:[["wonder","/ˈwʌndə/","kỳ quan","Ha Long Bay is one of the natural wonders of the world."],["peak","/piːk/","đỉnh núi","The peak of Fansipan is 3,143 metres high."],["valley","/ˈvæli/","thung lũng","A quiet river runs through the green valley."],["ecosystem","/ˈiːkəʊsɪstəm/","hệ sinh thái","The forest ecosystem is home to many rare animals."],["paradise","/ˈpærədaɪs/","thiên đường","The island looks like a paradise with white sand and blue water."],["majestic","/məˈdʒestɪk/","hùng vĩ, tráng lệ","We stood in silence before the majestic waterfall."],["access","/ˈækses/","đường vào; tiếp cận","Visitors can access the cave by boat only."],["breathtaking","/ˈbreθteɪkɪŋ/","đẹp đến nghẹt thở","The view from the top of the mountain is breathtaking."]],
+  listen:{script:"Tour guide: Welcome to Phong Nha Cave. A visitor asked me if the cave was discovered by a local man. Yes, it was found by a local logger in 1990. Another visitor asked whether visitors could swim inside the cave. I'm sorry, swimming is not allowed, because we must protect the ecosystem. The boat trip takes about two hours. Please stay seated and enjoy the majestic rock formations.",
+    qs:[["Who discovered the cave?",["A scientist","A local logger","A tour guide"],1,"'it was found by a local logger in 1990' — một người dân địa phương đi rừng."],["Can visitors swim inside the cave?",["Yes, freely","Yes, with a guide","No, it is not allowed"],2,"'swimming is not allowed, because we must protect the ecosystem'."],["How long does the boat trip take?",["About one hour","About two hours","About three hours"],1,"'The boat trip takes about two hours'."]]},
+  read:{title:"Ha Long Bay — A Sea of Stone Islands", text:"Ha Long Bay, in Quang Ninh Province, is one of Viet Nam's most famous natural wonders. More than 1,600 limestone islands rise from the green sea, creating a majestic landscape. Legend says dragons came down from the sky to protect the country, and 'Ha Long' means 'where the dragon descends into the sea'. Visitors can take a boat trip, explore amazing caves, or sleep one night on a ship. In 1994, UNESCO recognised Ha Long Bay as a World Natural Heritage site. Every year, millions of tourists visit, but local people and rangers work hard to keep the water clean and protect the ecosystem.",
+    qs:[["How many limestone islands are there in Ha Long Bay?",["About 600","More than 1,600","More than 6,000"],1,"'More than 1,600 limestone islands rise from the green sea'."],["What does 'Ha Long' mean?",["Dragon island","Where the dragon descends into the sea","Green sea"],1,"'Ha Long means where the dragon descends into the sea' — Hạ Long: rồng xuống biển."],["When did UNESCO recognise Ha Long Bay?",["In 1990","In 1994","In 2004"],1,"'In 1994, UNESCO recognised Ha Long Bay as a World Natural Heritage site'."]]},
+  speak:[["Have you ever visited a natural wonder?","Yes, I have. I visited Ha Long Bay last summer, and the view was breathtaking."],["Which natural wonder would you like to visit? Why?","I would like to visit Fansipan because I want to stand on the highest peak in Viet Nam."]],
+  write:{prompt:"Write a paragraph (60–80 words) introducing a natural wonder of Viet Nam to foreign visitors.", model:"Welcome to Son Doong Cave in Quang Binh Province. It is the largest cave in the world, so big that it has its own river and jungle inside. Visitors must join a guided tour and walk for several days to explore it. The cave is majestic and full of surprises. If you love adventure, this natural wonder will give you an experience you never forget.", tips:"Chào du khách → vị trí → điểm đặc biệt nhất → hoạt động có thể làm → lời mời/kết.",
+    frames:["Welcome to ___, one of the natural wonders of Viet Nam.","___ is famous for its ___, and visitors can ___ there.","If you love nature, you should visit ___ once, because the view there is truly breathtaking and unforgettable."]}},
+
+{ id:8, en:"Tourism", vi:"Du lịch", gram:"Articles • Relative pronouns",
+  vocab:[["destination","/ˌdestɪˈneɪʃn/","điểm đến","Da Lat is a popular destination for young travellers."],["itinerary","/aɪˈtɪnərəri/","lịch trình chuyến đi","Our itinerary includes three cities in five days."],["accommodation","/əˌkɒməˈdeɪʃn/","chỗ ở khi đi du lịch","We booked cheap accommodation near the beach."],["package tour","/ˈpækɪdʒ tʊə/","tour trọn gói","A package tour includes flights, hotels and meals."],["entrance","/ˈentrəns/","lối vào; vé vào cửa (entrance ticket)","The entrance to the museum is on the left."],["domestic","/dəˈmestɪk/","trong nước, nội địa","Domestic flights are usually cheaper than international ones."],["smooth","/smuːð/","suôn sẻ, thuận lợi","We had a smooth journey with no delays at all."],["self-guided","/ˌself ˈɡaɪdɪd/","(chuyến đi) tự túc","A self-guided tour gives you more freedom to explore."]],
+  listen:{script:"Travel announcement: Welcome aboard flight VN215 to Da Nang. The flight will take one hour and twenty minutes. Passengers who booked the package tour should meet our guide at the exit gate; she is holding a blue sign. The weather in Da Nang today is sunny and warm, about twenty-nine degrees. We wish you a smooth journey and a wonderful holiday.",
+    qs:[["How long is the flight to Da Nang?",["One hour","One hour and twenty minutes","Two hours"],1,"'The flight will take one hour and twenty minutes'."],["How can package-tour passengers find their guide?",["She wears a red hat","She is holding a blue sign","She waits at the ticket desk"],1,"'she is holding a blue sign' — cô hướng dẫn cầm biển màu xanh."],["What is the weather in Da Nang today?",["Rainy and cool","Sunny and warm, about 29°C","Cloudy and windy"],1,"'sunny and warm, about twenty-nine degrees'."]]},
+  read:{title:"Slow Travel: Enjoy the Journey", text:"Many tourists rush from one famous place to another, take photos, and leave. But a new trend called 'slow travel' is becoming popular. Slow travellers stay longer in one destination, walk around small streets, eat where local people eat, and learn a few words of the local language. It costs less money and is better for the environment. A traveller who spends a week in a small town will understand its culture much more deeply than a tourist who visits five cities in three days. Sometimes, the best souvenir is a story, not a thing you buy.",
+    qs:[["What do slow travellers do?",["Visit five cities in three days","Stay longer in one destination","Take photos and leave quickly"],1,"'Slow travellers stay longer in one destination' — ở lại lâu hơn tại một điểm đến."],["Why is slow travel good?",["It is more expensive","It costs less and is better for the environment","It is faster"],1,"'It costs less money and is better for the environment'."],["What is the best souvenir, according to the text?",["A photo","A local product","A story"],2,"Câu cuối: 'the best souvenir is a story, not a thing you buy'."]]},
+  speak:[["Do you prefer a package tour or a self-guided tour?","I prefer a self-guided tour because I can plan my own itinerary and stay longer at places I like."],["What should tourists do to protect the places they visit?","Tourists should not throw rubbish, and they should respect local customs and nature."]],
+  write:{prompt:"Write a paragraph (60–80 words) about a place you want to visit and what you will do there.", model:"I want to visit Hoi An, an ancient town in central Viet Nam. It is famous for its colourful lanterns and old houses. I will walk around the old streets in the evening, try the local food, and take a boat trip on the river. I also want to buy a small lantern as a souvenir. I hope my trip will be smooth and full of happy memories.", tips:"Nơi muốn đến → điểm nổi tiếng → các hoạt động (will + V) → mong ước kết bài.",
+    frames:["I want to visit ___, a famous destination in ___.","___ is a place which is famous for ___, and I will ___ when I get there.","I hope my trip will be smooth, and I will never forget the days I spend exploring this beautiful destination."]}},
+
+{ id:9, en:"World Englishes", vi:"Tiếng Anh trên thế giới", gram:"Determiners • Defining relative clauses",
+  vocab:[["bilingual","/baɪˈlɪŋɡwəl/","song ngữ, biết hai thứ tiếng","She is bilingual; she speaks Vietnamese and English."],["fluent","/ˈfluːənt/","trôi chảy, thành thạo","He speaks English fluently after years of practice."],["immigrant","/ˈɪmɪɡrənt/","người nhập cư","Many immigrants learn English at evening classes."],["official language","/əˈfɪʃl ˈlæŋɡwɪdʒ/","ngôn ngữ chính thức","English is an official language in Singapore."],["variety","/vəˈraɪəti/","biến thể, dạng (của ngôn ngữ)","Indian English is a variety of English."],["accent","/ˈæksent/","giọng, ngữ điệu","She speaks English with a soft Australian accent."],["translate","/trænzˈleɪt/","dịch","Can you translate this sentence into Vietnamese?"],["mother tongue","/ˈmʌðə tʌŋ/","tiếng mẹ đẻ","His mother tongue is Vietnamese, but he studies in English."]],
+  listen:{script:"Radio report: English is spoken in more than sixty countries. In India, millions of people use English at work and at university. In Singapore, children learn English at school from the age of six. A teacher in Kenya told us: 'English connects my students to the world, but we are proud of our own accent too.' Experts say there is no single 'correct' English — there are many world Englishes.",
+    qs:[["In how many countries is English spoken?",["More than 16","More than 60","More than 160"],1,"'English is spoken in more than sixty countries' — hơn 60 nước."],["When do children in Singapore start learning English at school?",["At the age of six","At the age of ten","At university"],0,"'children learn English at school from the age of six'."],["What do experts say about English?",["Only British English is correct","There are many world Englishes","Everyone must speak one accent"],1,"'there is no single correct English — there are many world Englishes'."]]},
+  read:{title:"One Language, Many Voices", text:"About 1.5 billion people are learning English today, but most of them will never live in Britain or America. A student in Ha Noi may use English to talk with a friend in Japan, a businessman in Brazil, or a teacher in Kenya. Each country adds its own words and accent. In India, people say 'prepone' — the opposite of 'postpone'. In Viet Nam, learners sometimes say 'open the light' instead of 'turn on the light'. These differences are not always mistakes; they show that English now belongs to the whole world. The most important thing is that people understand each other.",
+    qs:[["How many people are learning English today?",["About 150 million","About 1.5 billion","About 15 billion"],1,"'About 1.5 billion people are learning English today' — khoảng 1,5 tỉ người."],["What does 'prepone' mean in Indian English?",["To cancel a meeting","The opposite of 'postpone'","To prepare early"],1,"'prepone — the opposite of postpone' — dời lên sớm hơn, ngược với hoãn lại."],["What is the most important thing, according to the text?",["Speaking with a British accent","Having no mistakes","People understanding each other"],2,"'The most important thing is that people understand each other'."]]},
+  speak:[["Why are you learning English?","I am learning English because it will help me study, travel and make friends around the world."],["Do you think your English accent is a problem?","No, I don't. My accent is part of who I am. The important thing is to speak clearly."]],
+  write:{prompt:"Write a paragraph (60–80 words) about why English is important for Vietnamese students.", model:"English is important for Vietnamese students for many reasons. First, it helps us study better because many good books and websites are in English. Second, English gives us more chances to get a good job in the future. Finally, we can make friends with people from other countries and tell them about Viet Nam. That is why I try to practise English a little every day.", tips:"Câu chủ đề → First… → Second… → Finally… → câu kết nhắc lại quyết tâm.",
+    frames:["English is important for me because ___.","English is a language which connects Viet Nam with the world, so students who speak it well will have more opportunities.","The students who practise English a little every day will become fluent one day, and I want to be one of them."]}},
+
+{ id:10, en:"Planet Earth", vi:"Hành tinh Trái Đất", gram:"Non-defining relative clauses",
+  vocab:[["habitat","/ˈhæbɪtæt/","môi trường sống (của sinh vật)","The rainforest is a habitat for thousands of species."],["endangered","/ɪnˈdeɪndʒəd/","có nguy cơ tuyệt chủng","The saola is one of the most endangered animals in Viet Nam."],["pollution","/pəˈluːʃn/","sự ô nhiễm","Air pollution is a serious problem in big cities."],["deforestation","/diːˌfɒrɪˈsteɪʃn/","nạn phá rừng","Deforestation destroys the homes of wild animals."],["orbit","/ˈɔːbɪt/","quỹ đạo","The Earth moves around the Sun in an orbit."],["atmosphere","/ˈætməsfɪə/","khí quyển, bầu khí quyển","The atmosphere protects us from the Sun's strong rays."],["climate change","/ˈklaɪmət tʃeɪndʒ/","biến đổi khí hậu","Climate change makes summers hotter in many countries."],["biodiversity","/ˌbaɪəʊdaɪˈvɜːsəti/","đa dạng sinh học","Viet Nam is rich in biodiversity, with many rare plants and animals."]],
+  listen:{script:"Science class announcement: This Friday, our school will hold a 'Green Day'. Students will plant twenty trees behind the library and clean the school yard. Last year, we collected over three hundred plastic bottles in one morning. This year, each class will also make a poster about protecting habitats. Remember to bring your gloves and a water bottle. The activity starts at 7 a.m. — don't be late!",
+    qs:[["What will students plant on Green Day?",["Ten flowers","Twenty trees","Fifty bushes"],1,"'Students will plant twenty trees behind the library'."],["How many plastic bottles did they collect last year?",["Over 100","Over 300","Over 1,000"],1,"'we collected over three hundred plastic bottles' — hơn 300 chai nhựa."],["What time does the activity start?",["6 a.m.","7 a.m.","8 a.m."],1,"'The activity starts at 7 a.m.'"]]},
+  read:{title:"The Saola — A Treasure of Viet Nam's Forests", text:"The saola, which was discovered in 1992, is one of the rarest animals in the world. It lives in the forests of the Annamite Mountains, along the border between Viet Nam and Laos. The saola, which looks like an antelope but is related to cattle, has two long straight horns. Sadly, its habitat is shrinking because of deforestation, and very few saola remain in the wild. Scientists and forest rangers are working hard to protect it. The saola has become a symbol of Viet Nam's rich biodiversity — and a reminder that our planet's treasures need our care.",
+    qs:[["When was the saola discovered?",["In 1982","In 1992","In 2002"],1,"'The saola, which was discovered in 1992…'"],["Where does the saola live?",["In the Mekong Delta","In the Annamite Mountains","On Phu Quoc Island"],1,"'It lives in the forests of the Annamite Mountains' — dãy Trường Sơn."],["Why is the saola in danger?",["Its habitat is shrinking","It has no food","Scientists study it too much"],0,"'its habitat is shrinking because of deforestation' — môi trường sống thu hẹp vì phá rừng."]]},
+  speak:[["What can students do to protect the Earth?","Students can save water, plant trees and use less plastic to protect the Earth."],["Which animal in Viet Nam do you want to protect? Why?","I want to protect the saola because it is very rare and lives only in our country."]],
+  write:{prompt:"Write a paragraph (60–80 words) about one environmental problem and what we should do.", model:"Air pollution is a serious problem in my city. Many people travel by motorbike, and factories produce a lot of smoke. As a result, the air is dirty and many people get sick. I think we should use public transport more often and plant more trees. Our planet, which is our only home, deserves our love and protection.", tips:"Nêu vấn đề → nguyên nhân → hậu quả → việc nên làm (should + V) → câu kết.",
+    frames:["___ is a serious problem in my area.","___ , which is a big problem in my city, makes ___ worse every year.","Our planet, which is the only home we have, will stay green if everyone does small things like planting trees and saving water."]}},
+
+{ id:11, en:"Electronic Devices", vi:"Thiết bị điện tử", gram:"Suggest / advise / recommend + V-ing / that-clause",
+  vocab:[["device","/dɪˈvaɪs/","thiết bị","A smartphone is a very useful device for learning."],["portable","/ˈpɔːtəbl/","xách tay, dễ mang theo","This portable speaker is small enough for my bag."],["wireless","/ˈwaɪələs/","không dây","Wireless earphones are popular with teenagers."],["touchscreen","/ˈtʌtʃskriːn/","màn hình cảm ứng","You just tap the touchscreen to open the app."],["battery life","/ˈbætri laɪf/","thời lượng pin","This phone has a long battery life of two days."],["install","/ɪnˈstɔːl/","cài đặt (phần mềm)","Install the dictionary app before the lesson."],["update","/ʌpˈdeɪt/","cập nhật","Remember to update your apps every month."],["smartwatch","/ˈsmɑːtwɒtʃ/","đồng hồ thông minh","Her smartwatch counts her steps every day."]],
+  listen:{script:"Shop assistant: Good morning! Can I help you? Customer: I'm looking for a tablet for my son to study online. Shop assistant: I recommend this model. It has a ten-inch touchscreen, a long battery life, and it is light enough to carry to school. It costs three million nine hundred thousand dong, with a one-year warranty. Customer: That sounds good. Can you install a dictionary app for him? Shop assistant: Of course, free of charge.",
+    qs:[["What does the customer want to buy?",["A laptop","A tablet","A smartwatch"],1,"'I'm looking for a tablet for my son' — máy tính bảng cho con trai."],["What is special about the recommended model?",["It is the cheapest","It has a 10-inch touchscreen and long battery life","It is waterproof"],1,"'a ten-inch touchscreen, a long battery life'."],["How much does it cost?",["3,900,000 dong","2,900,000 dong","4,900,000 dong"],0,"'It costs three million nine hundred thousand dong' — 3.900.000 đồng."]]},
+  read:{title:"Phones in Class: Friend or Enemy?", text:"Many schools now allow students to bring smartphones to class, and teachers have different opinions. Some teachers say phones are useful: students can look up new words, take photos of the board, and use learning apps. Others worry that students will play games or chat during lessons. A school in Da Nang tried a simple rule: phones stay in a box at the front of the class, and students may use them only when the teacher asks. After one term, both teachers and students agreed the rule worked well. The phone, they said, is a good servant but a bad master.",
+    qs:[["What can students do with phones in class, according to some teachers?",["Play games","Look up new words and use learning apps","Chat with friends"],1,"'students can look up new words, take photos of the board, and use learning apps'."],["What rule did the school in Da Nang try?",["No phones at school at all","Phones stay in a box; students use them only when the teacher asks","Phones are used every lesson"],1,"'phones stay in a box at the front of the class… only when the teacher asks'."],["What is the final message of the text?",["Phones should be banned","A phone is a good servant but a bad master","Teachers dislike phones"],1,"Câu kết: 'The phone is a good servant but a bad master' — điện thoại là đầy tớ tốt nhưng là ông chủ xấu."]]},
+  speak:[["Which electronic device is most useful for your study? Why?","My smartphone is most useful because I can use a dictionary app and listen to English every day."],["What rules should students follow when using devices?","Students should not use phones late at night, and they should take breaks to protect their eyes."]],
+  write:{prompt:"Write a paragraph (60–80 words) giving advice about using electronic devices wisely.", model:"Electronic devices are very useful, but we must use them wisely. I suggest setting a time limit of two hours a day for games and social media. You should also keep your phone away from your bed so you can sleep well. I recommend using learning apps and English videos instead of only playing games. If we follow this advice, devices will help us study better, not worse.", tips:"Mở đầu nêu quan điểm → lời khuyên với suggest/recommend/should → kết luận.",
+    frames:["I suggest ___ for about ___ a day.","I recommend using ___ instead of ___ because it helps you ___.","Doctors advise that students should keep their phones away from their beds so that they can sleep deeply and wake up full of energy."]}},
+
+{ id:12, en:"Career Choices", vi:"Lựa chọn nghề nghiệp", gram:"Adverbial clauses of concession, result, reason",
+  vocab:[["career","/kəˈrɪə/","sự nghiệp, nghề nghiệp lâu dài","She wants a career in medicine, like her mother."],["demanding","/dɪˈmɑːndɪŋ/","đòi hỏi cao, vất vả","Being a surgeon is a demanding but meaningful job."],["rewarding","/rɪˈwɔːdɪŋ/","bổ ích, xứng đáng","Teaching is hard work, but it is very rewarding."],["vocational","/vəʊˈkeɪʃnl/","(thuộc về) dạy nghề","He chose a vocational school to become an electrician."],["qualification","/ˌkwɒlɪfɪˈkeɪʃn/","bằng cấp, trình độ chuyên môn","This job requires a university qualification."],["training","/ˈtreɪnɪŋ/","sự đào tạo, khóa huấn luyện","New nurses receive six months of training."],["teamwork","/ˈtiːmwɜːk/","kỹ năng làm việc nhóm","Teamwork is important in almost every job."],["decision","/dɪˈsɪʒn/","quyết định","Choosing a career is one of the biggest decisions in life."]],
+  listen:{script:"Career talk: Good morning, students. Choosing a job is not easy, so let me give you three pieces of advice. First, choose a job you enjoy, because you will do it for many years. Second, learn about the training you need — some jobs need a university degree, others need a vocational course. Finally, don't choose a job only for money. Although doctors earn well, the work is demanding, and you must truly want to help people. Follow your heart, but use your head too.",
+    qs:[["What is the first piece of advice?",["Choose a job that pays well","Choose a job you enjoy","Choose a job near home"],1,"'choose a job you enjoy, because you will do it for many years'."],["What do some jobs need instead of a university degree?",["A driving licence","A vocational course","Nothing"],1,"'some jobs need a university degree, others need a vocational course'."],["Why is being a doctor demanding?",["The training is short","You must truly want to help people","Doctors work alone"],1,"'the work is demanding, and you must truly want to help people'."]]},
+  read:{title:"Not Only One Road", text:"When Minh finished Grade 9, his parents wanted him to become an engineer because engineers earn good money. However, Minh loved cooking and dreamed of becoming a chef. He was so nervous that he could not sleep for a week. Then his teacher told him: 'There is not only one road to success. A good chef needs training, creativity and teamwork, just like an engineer.' Minh talked honestly with his parents, and they agreed to let him try a vocational cooking course during the summer. He worked hard, and because he loved the job, he learned very fast. Last month, Minh won a young chefs' competition in his city.",
+    qs:[["What did Minh's parents want him to become?",["A chef","An engineer","A teacher"],1,"'his parents wanted him to become an engineer'."],["What did Minh's teacher say?",["Cooking is not a real job","There is not only one road to success","Minh must obey his parents"],1,"'There is not only one road to success' — không chỉ có một con đường đến thành công."],["Why did Minh learn very fast?",["Because the course was easy","Because he loved the job","Because his parents helped him"],1,"'because he loved the job, he learned very fast'."]]},
+  speak:[["What job would you like to do in the future? Why?","I would like to be a teacher because I love children and teaching is a rewarding job."],["What should students think about when choosing a career?","Students should think about what they enjoy, what they are good at, and the training they need."]],
+  write:{prompt:"Write a paragraph (60–80 words) about the job you would like to do in the future.", model:"In the future, I would like to become a doctor. Although the training is long and the work is demanding, I want to help sick people get better. I will study science subjects hard and learn English well so I can read medical books. I know the road will not be easy, but because this is my dream, I will never give up.", tips:"Nêu nghề mơ ước → lý do (although… để nhượng bộ) → kế hoạch học tập → quyết tâm kết bài.",
+    frames:["In the future, I would like to become a ___.","Although the training for this job is long, I want to ___ because ___.","I will study hard and never give up, so that one day I can become a good ___ and make my family proud."]}}
+];
+
+/* ============ GRAMMAR LESSONS (short, original) ============ */
+var GRAMMAR = {
+1:{title:"Từ để hỏi + to-V • Cụm động từ (phrasal verbs)", rule:"Khi muốn nói “không biết / chưa quyết định + làm gì, đi đâu, hỏi ai…”, ta dùng: <b>Wh-word (what, where, when, who, how…) + to + động từ nguyên thể</b>. Ví dụ: I don't know <i>where to buy</i> tickets. Ngoài ra, Unit này có nhiều <b>cụm động từ</b>: động từ + giới từ/trạng từ tạo nghĩa mới, như <i>look after</i> (chăm sóc), <i>pass down</i> (truyền lại), <i>find out</i> (tìm ra).",
+  ex:["She asked me <b>what to bring</b> to the pottery workshop.","I don't know <b>who to ask</b> for help in this village.","Grandmother <b>passed down</b> her recipes to my mother."],
+  qs:[["I don't know ___ for the school festival.",["what to buy","what buy","to buy what"],0,"Sau 'don't know' cần Wh-word + to-V: 'what to buy' (mua gì). 'Buy' không đứng một mình sau know trong cấu trúc này."],["Please tell me ___ to the handicraft village.",["how getting","how to get","to get how"],1,"Hỏi đường/cách đi dùng 'how to get' (đi như thế nào)."],["Can you ___ the meaning of this word in the dictionary?",["look up","look after","look down"],0,"'Look up' = tra cứu (từ điển). 'Look after' = chăm sóc; 'look down' không hợp nghĩa ở đây."]]},
+2:{title:"So sánh kép (Double comparatives)", rule:"Cấu trúc <b>The + so sánh hơn + mệnh đề, the + so sánh hơn + mệnh đề</b> diễn tả “càng… càng…”: <i>The more you practise, the better you speak.</i> Với tính từ dài: <i>more and more + tính từ</i> (ngày càng…). Tính từ ngắn: thêm -er; bất quy tắc: good → better, bad → worse.",
+  ex:["<b>The more</b> cars there are, <b>the more congested</b> the streets become.","<b>The taller</b> the buildings are, <b>the smaller</b> the sky looks.","City life is getting <b>more and more</b> expensive."],
+  qs:[["The more you study, the ___ you understand.",["good","better","best"],1,"So sánh kép cần so sánh hơn: good → better. 'The more…, the better…'."],["The streets are getting ___ every year.",["busy and busy","more and more busy","busier and busier"],2,"Tính từ ngắn 'busy' → 'busier and busier' (ngày càng đông/bận rộn hơn)."],["The ___ the exam is, the more nervous I feel.",["hard","harder","hardest"],1,"Vế đầu của so sánh kép cũng dùng so sánh hơn: 'The harder the exam is…'."]]},
+3:{title:"Câu điều kiện loại 1 với động từ khuyết thiếu", rule:"Câu điều kiện loại 1 nói về điều có thể xảy ra: <b>If + hiện tại đơn, S + will/can/must/should + V</b>. Ngoài <i>will</i>, ta có thể dùng <i>should</i> (nên), <i>must</i> (phải), <i>can</i> (có thể) để đưa lời khuyên: <i>If you feel tired, you <b>should</b> rest.</i> Lưu ý: mệnh đề If dùng hiện tại đơn, không dùng will.",
+  ex:["If you eat too much fast food, you <b>will</b> gain weight.","If you feel stressed, you <b>should</b> talk to your parents.","You <b>must</b> sleep enough if you want to concentrate in class."],
+  qs:[["If it ___ tomorrow, we will stay at home.",["rains","will rain","rained"],0,"Mệnh đề If của câu điều kiện loại 1 dùng hiện tại đơn: 'rains' (không dùng will rain)."],["If you want to be healthy, you ___ eat more vegetables.",["should","would","did"],0,"Đưa lời khuyên dùng 'should' + V: 'you should eat…'."],["If Nam ___ hard, he will pass the exam.",["studies","will study","study"],0,"Chủ ngữ 'Nam' (số ít) + hiện tại đơn → 'studies'."]]},
+4:{title:"Quá khứ tiếp diễn • Wish + quá khứ đơn", rule:"<b>Quá khứ tiếp diễn</b> (was/were + V-ing) diễn tả hành động đang xảy ra tại một thời điểm trong quá khứ, thường bị cắt ngang bởi một hành động ngắn (quá khứ đơn): <i>While I <b>was walking</b> home, it rained.</i> Cấu trúc <b>wish + quá khứ đơn</b> diễn tả điều ước trái với hiện tại: <i>I wish I <b>lived</b> near my grandparents</i> (thực tế: không sống gần).",
+  ex:["While my mother <b>was cooking</b>, I was setting the table.","I wish I <b>could</b> visit my hometown every month.","They <b>were playing</b> outside when the storm came."],
+  qs:[["While I ___ my homework, the phone rang.",["am doing","was doing","do"],1,"Hành động đang diễn ra trong quá khứ bị cắt ngang → quá khứ tiếp diễn 'was doing'."],["I wish I ___ a bigger house for my family.",["have","had","will have"],1,"Wish + quá khứ đơn diễn tả ước muốn trái hiện tại: 'I wish I had…'."],["At 8 p.m. last night, we ___ dinner together.",["were having","have","has"],0,"Thời điểm xác định trong quá khứ + hành động đang diễn ra → 'were having'."]]},
+5:{title:"Hiện tại hoàn thành (Present perfect)", rule:"Cấu trúc: <b>have/has + V3 (quá khứ phân từ)</b>. Dùng để: (1) nói trải nghiệm — <i>I have visited Hue twice</i>, thường với <i>ever/never</i>; (2) hành động bắt đầu trong quá khứ, kéo dài đến nay — với <i>since + mốc thời gian</i>, <i>for + khoảng thời gian</i>; (3) việc vừa mới xong — <i>just, already, yet</i>.",
+  ex:["Have you <b>ever</b> tried bun cha? — Yes, I have.","She has lived in Ha Noi <b>since</b> 2020.","We have <b>just</b> finished our volunteer work."],
+  qs:[["I have lived in this town ___ ten years.",["since","for","from"],1,"Khoảng thời gian (ten years) dùng 'for'; mốc thời gian (2020) mới dùng 'since'."],["___ you ever been to Da Lat?",["Has","Did","Have"],2,"Chủ ngữ 'you' + hiện tại hoàn thành → 'Have you ever been…'."],["He has worked here since ___.",["three years","2021","a long time"],1,"'Since' đi với mốc thời gian cụ thể: 'since 2021'."]]},
+6:{title:"Động từ + to-V • Động từ + V-ing", rule:"Một số động từ đi với <b>to-V</b>: <i>decide, want, hope, plan, agree, promise + to V</i> (quyết định, muốn, hi vọng…). Một số đi với <b>V-ing</b>: <i>enjoy, finish, avoid, practise, suggest + V-ing</i> (thích, hoàn thành, tránh…). Một số dùng được cả hai với nghĩa gần giống nhau: <i>like, love, hate, start</i>. Mẹo: động từ chỉ ý định/kế hoạch thường đi với to-V; động từ chỉ việc đang/tận hưởng thường đi với V-ing.",
+  ex:["Young people <b>decide to move</b> to big cities for work.","My grandmother <b>enjoys telling</b> stories about the past.","He <b>plans to build</b> a small house near his parents."],
+  qs:[["She decided ___ English at university.",["studying","to study","study"],1,"'Decide' đi với to-V: 'decided to study'."],["Do you enjoy ___ with your grandparents?",["to live","living","live"],1,"'Enjoy' đi với V-ing: 'enjoy living'."],["They suggested ___ dinner together on Sunday.",["to have","have","having"],2,"'Suggest' đi với V-ing: 'suggested having dinner'."]]},
+7:{title:"Câu tường thuật: câu hỏi Yes/No", rule:"Khi thuật lại câu hỏi Yes/No, dùng: <b>S + asked + (O) + if/whether + S + V (lùi thì)</b>. Không còn đảo ngữ, không dùng dấu '?'. Lùi thì: hiện tại đơn → quá khứ đơn; <i>will → would</i>; <i>can → could</i>. Ví dụ: “Do you like Ha Long Bay?” → He asked me <i>if I liked</i> Ha Long Bay.",
+  ex:["“Is the cave open today?” → She asked <b>if the cave was open</b> that day.","“Can we swim here?” → They asked <b>whether they could swim</b> there.","He asked me <b>if I had</b> visited Fansipan before."],
+  qs:[["“Do you like natural wonders?” → He asked me ___ I liked natural wonders.",["that","if","do"],1,"Câu hỏi Yes/No khi tường thuật dùng 'if' hoặc 'whether' (không dùng 'that', không giữ 'do')."],["“Will you visit the bay tomorrow?” → She asked ___ I would visit the bay the next day.",["whether","what","did"],0,"Câu hỏi Yes/No → 'whether/if' + mệnh đề đã lùi thì (will → would)."],["“Are you a student?” → The man asked me if I ___ a student.",["am","was","were"],1,"Lùi thì: 'are' → 'was' (chủ ngữ I). Trong câu tường thuật không đảo ngữ."]]},
+8:{title:"Mạo từ (a / an / the / không mạo từ) • Đại từ quan hệ", rule:"<b>a/an</b>: danh từ số ít nhắc lần đầu, chưa xác định. <b>the</b>: đã xác định, duy nhất (the Sun, the sea), hoặc nhắc lại lần hai. Không dùng mạo từ trước tên bữa ăn, môn học, ngôn ngữ. <b>Đại từ quan hệ</b>: <i>who</i> (người), <i>which</i> (vật), <i>that</i> (cả hai), <i>where</i> (nơi chốn), <i>whose</i> (sở hữu).",
+  ex:["We visited <b>a</b> small village. <b>The</b> village was very peaceful.","<b>The</b> Sun rises in the east.","The guide <b>who</b> helped us was very kind."],
+  qs:[["I bought ___ new bag yesterday. The bag is blue.",["a","an","the"],0,"Nhắc lần đầu, danh từ bắt đầu bằng phụ âm → 'a new bag'."],["The man ___ is standing at the gate is our guide.",["which","who","where"],1,"'The man' là người → đại từ quan hệ 'who'."],["We stayed in a hotel ___ was near the beach.",["who","which","whose"],1,"'A hotel' là vật → 'which' (hoặc that)."]]},
+9:{title:"Từ hạn định (Determiners) • Mệnh đề quan hệ xác định", rule:"<b>Từ hạn định</b> đứng trước danh từ: <i>this/that/these/those</i> (chỉ định), <i>some/any</i> (một ít/một vài — <i>some</i> trong câu khẳng định và lời mời, <i>any</i> trong câu hỏi/phủ định), <i>much/many</i> (nhiều — <i>many</i> + danh từ đếm được, <i>much</i> + không đếm được), <i>each/every</i> (mỗi). <b>Mệnh đề quan hệ xác định</b> bổ nghĩa cần thiết cho danh từ, không có dấu phẩy: <i>Students <b>who</b> practise daily improve fast.</i>",
+  ex:["There are <b>many</b> varieties of English in the world.","Do you have <b>any</b> questions about this lesson?","The language <b>that</b> people speak in Singapore is special."],
+  qs:[["How ___ English speakers are there in the world?",["much","many","any"],1,"'Speakers' là danh từ đếm được số nhiều → 'many'."],["Would you like ___ more tea?",["any","some","many"],1,"Lời mời/đề nghị lịch sự dùng 'some' dù là câu hỏi: 'Would you like some…?'."],["The students ___ study English every day will speak fluently.",["which","who","whose"],1,"'The students' là người → mệnh đề quan hệ xác định dùng 'who'."]]},
+10:{title:"Mệnh đề quan hệ không xác định (Non-defining relative clauses)", rule:"Mệnh đề quan hệ <b>không xác định</b> chỉ thêm thông tin phụ, <b>luôn có hai dấu phẩy</b> ngăn cách, và bỏ đi câu vẫn đủ nghĩa: <i>Ha Long Bay, <b>which</b> is in Quang Ninh, is beautiful.</i> Dùng <i>who</i> cho người, <i>which</i> cho vật. Lưu ý quan trọng: trong mệnh đề này <b>không dùng 'that'</b>.",
+  ex:["The saola, <b>which</b> was discovered in 1992, is very rare.","My teacher, <b>who</b> loves nature, often takes us to the forest.","Earth, <b>which</b> is our home, needs our protection."],
+  qs:[["Ha Long Bay, ___ is a World Heritage site, attracts many tourists.",["that","which","what"],1,"Mệnh đề không xác định (có dấu phẩy) dùng 'which', không dùng 'that'."],["Mr Nam, ___ is a forest ranger, protects endangered animals.",["who","which","that"],0,"Người + mệnh đề không xác định → 'who'."],["Cau nào đúng dấu phẩy?",["My school which is near the river is old.","My school, which is near the river, is old.","My school, that is near the river, is old."],1,"Thông tin phụ phải đặt giữa hai dấu phẩy và dùng 'which', không dùng 'that'."]]},
+11:{title:"Suggest / advise / recommend + V-ing hoặc mệnh đề that", rule:"Ba động từ đưa lời khuyên: <b>suggest / recommend + V-ing</b> (<i>I suggest <b>using</b> a dictionary app</i>) hoặc <b>suggest / recommend + that + S + (should) + V</b>. Riêng <b>advise + O + to-V</b>: <i>The teacher advised us <b>to update</b> the app.</i> Không nói “suggest me to…”; hãy nói “suggest that I…” hoặc “suggest V-ing”.",
+  ex:["I <b>recommend installing</b> an English dictionary app.","The doctor <b>advised him to rest</b> more.","She <b>suggested that</b> we <b>should charge</b> the phone at night."],
+  qs:[["I suggest ___ a smartwatch to count your steps.",["to buy","buying","buy"],1,"'Suggest' + V-ing: 'suggest buying'. Không dùng 'suggest to buy'."],["The teacher advised us ___ the new software.",["installing","to install","install"],1,"'Advise + O + to-V': 'advised us to install'."],["Experts recommend that students ___ devices less at night.",["using","to use","use"],2,"Sau 'recommend that + S', động từ ở dạng nguyên thể (hoặc should + V): 'students use…'."]]},
+12:{title:"Mệnh đề trạng ngữ: nhượng bộ, kết quả, lý do", rule:"<b>Nhượng bộ</b>: <i>although / even though / though + mệnh đề</i> (mặc dù) — <i>Although it rained, we went out.</i> <b>Kết quả</b>: <i>so + mệnh đề</i>; <i>so + adj/adv + that</i> (quá… đến nỗi); <i>such + (a/an) + adj + N + that</i>. <b>Lý do</b>: <i>because / since / as + mệnh đề</i>; <i>because of + danh từ/cụm danh từ</i> (không phải mệnh đề).",
+  ex:["<b>Although</b> the job is demanding, many people love it.","He was <b>so tired that</b> he fell asleep in class.","<b>Because</b> she loved cooking, she learned very fast."],
+  qs:[["___ he was tired, he finished all his homework.",["Because","Although","So"],1,"Hai vế trái ngược nhau (mệt nhưng vẫn làm xong) → nhượng bộ 'Although'."],["It was ___ a difficult exam that many students failed.",["so","such","very"],1,"Trước '(a) + tính từ + danh từ' dùng 'such': 'such a difficult exam that…'."],["She stayed at home ___ the heavy rain.",["because","because of","although"],1,"Sau chỗ trống là cụm danh từ 'the heavy rain' (không có động từ) → 'because of'."]]}
+};
+
+
+/* ============ IELTS / TOEFL PATHWAY (format simulation, original) ============ */
+var EXAM = [
+{ step:"Bước 1 • IELTS Reading", type:"IELTS Reading — True / False / Not Given", title:"Đọc hiểu kiểu IELTS", mins:10,
+  tip:"Mẹo làm bài: đọc câu hỏi trước, gạch chân từ khóa; đáp án thường xuất hiện theo thứ tự trong bài. 'Not Given' nghĩa là bài KHÔNG nhắc tới — đừng đoán từ kiến thức bên ngoài.",
+  text:"Public libraries are changing. In the past, people visited libraries mainly to borrow books. Today, many libraries also offer free internet, study rooms and English clubs. A recent survey in one large city found that 70% of young visitors come to study with friends, not to borrow books. Some libraries even open 24 hours during exam weeks. However, librarians say that quiet reading rooms are still the most popular spaces in the building.",
+  qs:[["In the past, people went to libraries mainly to borrow books.",["True","False","Not Given"],0,"Đoạn văn nói rõ: 'people visited libraries mainly to borrow books' → True."],
+      ["Most young visitors come to borrow books, according to the survey.",["True","False","Not Given"],1,"Khảo sát nói 70% đến để học cùng bạn bè, KHÔNG phải mượn sách → False."],
+      ["All libraries in the city open 24 hours.",["True","False","Not Given"],1,"Chỉ 'some libraries' mở 24h trong tuần thi → nói 'all' là sai → False."],
+      ["The city has exactly 12 public libraries.",["True","False","Not Given"],2,"Bài không hề nhắc số lượng thư viện → Not Given."]]},
+{ step:"Bước 2 • IELTS Listening", type:"IELTS Listening — Multiple Choice", title:"Nghe kiểu IELTS (giáo viên ảo đọc)", mins:5,
+  tip:"Mẹo làm bài: đọc trước các lựa chọn, nghe bắt từ khóa và con số; người nói thường nhắc một đáp án 'giả' rồi mới chốt đáp án thật — nghe đến hết câu mới chọn.",
+  script:"Good morning. The school science fair will take place on Friday the 20th of June in the main hall. Students must register before Wednesday. Each team can have up to four members. This year, the first prize is a telescope, and all participants will receive a certificate. Please bring your projects to school on Thursday afternoon for checking.",
+  qs:[["When is the science fair?",["Friday 13 June","Friday 20 June","Wednesday 18 June"],1,"'Friday the 20th of June' (thứ Tư là hạn đăng ký, không phải ngày hội chợ)."],
+      ["What is the first prize?",["A microscope","A telescope","A certificate"],1,"'the first prize is a telescope' — giải nhất là kính thiên văn; certificate là cho mọi thí sinh."],
+      ["When must students bring their projects?",["Friday morning","Thursday afternoon","Wednesday"],1,"'on Thursday afternoon for checking'."]]},
+{ step:"Bước 3 • IELTS Speaking", type:"IELTS Speaking Part 1 — Sample Answers", title:"Nói kiểu IELTS Part 1",
+  tip:"Mẹo làm bài: Part 1 chỉ hỏi về đời sống hằng ngày. Trả lời 2–3 câu: trả lời trực tiếp → thêm một lý do (because…) → thêm một chi tiết nhỏ. Đừng học thuộc lòng, hãy nói tự nhiên.",
+  pairs:[["Do you enjoy reading? Why?","Yes, I do. I read for about twenty minutes before bed. Reading helps me relax and learn new words at the same time."],
+         ["What kind of music do you like?","I'm a big fan of pop music because the melodies are catchy. I often listen to music while I'm doing my homework."],
+         ["Do you prefer studying alone or with friends?","I prefer studying with friends because we can explain difficult lessons to each other. However, before exams, I study alone to concentrate better."]],
+  note:"Bấm loa nghe câu trả lời mẫu, đọc theo, rồi ghi âm và tự trả lời bằng ý của em ở phần Nói của các Unit."},
+{ step:"Bước 4 • IELTS Writing", type:"IELTS Writing — Model Essay", title:"Viết kiểu IELTS (bài mẫu)", mins:15,
+  tip:"Mẹo làm bài: nêu quan điểm ngay ở câu đầu; mỗi đoạn thân bài một ý chính, mở đầu bằng Firstly / Secondly; kết bài bằng Therefore + nhắc lại quan điểm. Ưu tiên đúng ngữ pháp hơn dùng từ khó.",
+  prompt:"Some people think students should study only subjects they like. Do you agree or disagree? — Hãy viết thử 3–4 câu mở bài và thân bài của em vào khung dưới, rồi xem bài mẫu.",
+  model:"In my opinion, students should study a wide range of subjects, not only the ones they enjoy. Firstly, basic subjects like maths and science build important thinking skills for any future job. Secondly, young people may discover a new talent when they try a subject they have never studied before. Therefore, schools should keep a balanced timetable for all students.",
+  note:"Cấu trúc nên dùng: In my opinion… / Firstly… / Secondly… / Therefore… — nêu quan điểm rõ ràng ngay câu đầu."},
+{ step:"Bước 5 • TOEFL Vocabulary", type:"TOEFL Vocabulary in Context", title:"Từ vựng trong ngữ cảnh kiểu TOEFL", mins:8,
+  tip:"Mẹo làm bài: đừng dịch từng từ — hãy đọc cả câu, đoán nghĩa từ ngữ cảnh, rồi mới đối chiếu 3 lựa chọn. Từ đúng thường là từ đồng nghĩa 'gần nhất', không phải từ giống mặt chữ.",
+  qs:[["'The new bridge is a remarkable achievement for the town.' — The word REMARKABLE is closest in meaning to:",["ordinary","impressive","expensive"],1,"Remarkable = đáng chú ý, ấn tượng → impressive."],
+      ["'Plants absorb water from the soil through their roots.' — ABSORB is closest in meaning to:",["take in","give out","throw away"],0,"Absorb = hấp thụ, hút vào → take in."],
+      ["'She gave a brief answer and left quickly.' — BRIEF is closest in meaning to:",["polite","short","wrong"],1,"Brief = ngắn gọn → short."],
+      ["'The museum preserves ancient objects carefully.' — PRESERVES is closest in meaning to:",["sells","keeps safe","copies"],1,"Preserve = bảo quản, gìn giữ → keeps safe."]]}
+];
+
+/* ============ GRADE-10 ENTRANCE PRACTICE (original, exam-style) ============ */
+var ENTRANCE = [
+{ title:"Phần 1 • Phát âm & trọng âm", sub:"Chọn từ có phần gạch chân phát âm khác, hoặc trọng âm khác với các từ còn lại.",
+  qs:[["Chọn từ có trọng âm khác:",["'teacher","'doctor","be'gin","'happy"],2,"Begin nhấn âm 2 (be-GIN); teacher, doctor, happy đều nhấn âm 1."],
+      ["Chọn từ có phần -ed phát âm khác:",["watched","played","stopped","washed"],1,"Played đọc là /d/; watched, stopped, washed đều đọc là /t/."],
+      ["Chọn từ có âm 'ch' phát âm khác:",["chair","school","chicken","watch"],1,"School đọc 'ch' là /k/; chair, chicken, watch đọc là /tʃ/."],
+      ["Chọn từ có trọng âm khác:",["de'cide","'happen","'listen","'answer"],0,"Decide nhấn âm 2; happen, listen, answer nhấn âm 1."]]},
+{ title:"Phần 2 • Dạng từ (Word form)", sub:"Chọn dạng đúng của từ để điền vào câu.",
+  qs:[["He speaks English very ___. (FLUENT)",["fluent","fluently","fluency"],1,"Sau động từ 'speaks' cần trạng từ → 'fluently'."],
+      ["She is a ___ singer. Everyone loves her voice. (BEAUTY)",["beauty","beautiful","beautifully"],1,"Trước danh từ 'singer' cần tính từ → 'beautiful'."],
+      ["___, he passed the exam with high marks. (LUCKY)",["Luck","Lucky","Luckily"],2,"Đầu câu, bổ nghĩa cho cả câu → trạng từ 'Luckily' (may mắn thay)."],
+      ["We must protect the ___ environment. (NATURE)",["nature","natural","naturally"],1,"Trước danh từ 'environment' cần tính từ → 'natural'."]]},
+{ title:"Phần 3 • Đọc điền khuyết (Cloze)", sub:"Đọc đoạn văn và chọn từ đúng cho mỗi chỗ trống.",
+  text:"English is (1) ___ most popular language in the world. Millions of students learn it (2) ___ it helps them study and work better. In Viet Nam, English is taught in most schools. Students (3) ___ practise listening every day will improve quickly. The best way to learn is to use English often — in class, at home, and even (4) ___ your friends.",
+  qs:[["(1) ___",["a","the","an"],1,"So sánh nhất (the most + adj) luôn dùng 'the': 'the most popular'."],
+      ["(2) ___",["because","although","but"],0,"Vế sau nêu lý do (vì nó giúp…) → 'because'."],
+      ["(3) ___",["which","who","whose"],1,"'Students' là người → đại từ quan hệ 'who'."],
+      ["(4) ___",["with","on","at"],0,"Đi với bạn bè: 'with your friends'."]]},
+{ title:"Phần 4 • Viết lại câu", sub:"Chọn câu viết lại đúng và gần nghĩa nhất với câu gốc.",
+  qs:[["“I am a student,” she said. →",["She said that she is a student.","She said that she was a student.","She said that I was a student."],1,"Tường thuật: lùi thì is → was, đổi ngôi I → she."],
+      ["He started learning English five years ago. →",["He has learned English for five years.","He has learned English since five years.","He learned English for five years ago."],0,"Bắt đầu trong quá khứ, kéo dài đến nay → hiện tại hoàn thành + 'for' + khoảng thời gian."],
+      ["The book is too difficult for me to read. →",["The book is not easy enough for me to read.","The book is easy enough for me to read.","The book is so easy that I can read it."],0,"'Too difficult to read' = quá khó = 'not easy enough to read'."],
+      ["Although it rained heavily, we went to school. →",["In spite of the heavy rain, we went to school.","In spite of it rained heavily, we went to school.","Because of the heavy rain, we went to school."],0,"Although + mệnh đề = In spite of + cụm danh từ 'the heavy rain'."]]},
+{ title:"Phần 5 • Tìm lỗi sai", sub:"Chọn phần được viết hoa là phần chứa lỗi sai cần sửa.",
+  qs:[["She HAVE lived here since 2020.",["HAVE","lived","since"],0,"Chủ ngữ 'She' + hiện tại hoàn thành → 'has', không phải 'have'."],
+      ["I wish I AM taller.",["wish","AM","taller"],1,"Sau wish (ước trái hiện tại) dùng quá khứ đơn: 'were' (I wish I were taller)."],
+      ["The students, who IS in class 9A, are very friendly.",["students","IS","friendly"],1,"Chủ ngữ 'students' số nhiều → 'are', không phải 'is'."],
+      ["He asked me where DO I LIVE.",["asked","where","DO I LIVE"],2,"Câu tường thuật không đảo ngữ: 'where I lived' (không dùng 'do I live')."]]}
+];
+
+/* ============ PLACEMENT CHECK (original) ============ */
+var PLACEMENT = [
+["She ___ to school by bike every day.",["go","goes","going"],1,"Hiện tại đơn, chủ ngữ 'She' → 'goes'."],
+["Listen! The birds ___ in the garden now.",["sing","are singing","sang"],1,"Có 'Listen!' và 'now' → hiện tại tiếp diễn 'are singing'."],
+["I have lived in Ha Noi ___ 2019.",["for","since","from"],1,"Mốc thời gian 2019 → 'since'."],
+["If it rains tomorrow, we ___ at home.",["stay","will stay","stayed"],1,"Điều kiện loại 1: mệnh đề chính dùng 'will'."],
+["The man ___ helped me yesterday is my teacher.",["which","who","whose"],1,"Người → 'who'."],
+["He asked me if I ___ English.",["like","liked","likes"],1,"Tường thuật câu hỏi Yes/No: lùi thì like → liked."],
+["The more you read, the ___ your vocabulary becomes.",["rich","richer","richest"],1,"So sánh kép cần so sánh hơn: 'richer'."],
+["Ha Long Bay, ___ is in Quang Ninh, is very famous.",["that","which","who"],1,"Mệnh đề không xác định (có dấu phẩy) dùng 'which'."],
+["I suggest ___ this app every day.",["use","to use","using"],2,"Suggest + V-ing → 'using'."],
+["Although she was tired, she kept working. — 'Although' diễn tả:",["lý do","nhượng bộ (trái ngược)","kết quả"],1,"Although = mặc dù → nhượng bộ."]
+];
+var PLACE_LEVELS = [
+{min:0,max:4,label:"Nền tảng",text:"Em nên bắt đầu từ Unit 1 và học chắc từng phần — từ vựng, ngữ pháp rồi mới sang nghe/nói. Đừng vội, chậm mà chắc!"},
+{min:5,max:7,label:"Khá vững",text:"Em đã có nền tảng tốt. Hãy học tiếp các Unit theo thứ tự, chú ý phần Ngữ pháp và khu Ôn thi vào 10 để chắc điểm."},
+{min:8,max:10,label:"Nâng cao",text:"Xuất sắc! Em có thể học nhanh các Unit và dành nhiều thời gian cho khu IELTS & TOEFL để vươn xa hơn."}
+];
+
+var BADGES = [
+{ id:"first", icon:"🌱", name:"Bước đầu tiên", cond:function(s){return s.points>=10;} },
+{ id:"vocab", icon:"📚", name:"Chuyên gia từ vựng", cond:function(s){return s.unitsDone.length>=1;} },
+{ id:"listener", icon:"🎧", name:"Đôi tai vàng", cond:function(s){return s.correct>=10;} },
+{ id:"explorer", icon:"🧭", name:"Nhà thám hiểm", cond:function(s){return s.unitsDone.length>=3;} },
+{ id:"global", icon:"🌍", name:"Công dân toàn cầu", cond:function(s){return s.examCorrect>=5;} },
+{ id:"star", icon:"⭐", name:"Ngôi sao lớp 9", cond:function(s){return s.points>=300;} }
+];
+
+
+/* ============ STATE (localStorage on learner's device; v1 keys kept) ============ */
+var KEY="bacHanhEng9_v1";
+var state = {points:0, correct:0, examCorrect:0, unitsDone:[], parts:{}, answered:{},
+  cards:{}, review:{}, days:{}, drafts:{}, checks:{}, placement:null, placeAns:{}, goal:15};
+try{ var saved=localStorage.getItem(KEY); if(saved){ var parsed=JSON.parse(saved); for(var k in parsed){ state[k]=parsed[k]; } } }catch(e){}
+/* migrate v1 answered values (true) to 1 = answered-correct */
+for(var ak in state.answered){ if(state.answered[ak]===true) state.answered[ak]=1; }
+if(!state.cards) state.cards={}; if(!state.review) state.review={}; if(!state.days) state.days={};
+if(!state.drafts) state.drafts={}; if(!state.checks) state.checks={}; if(!state.placeAns) state.placeAns={};
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} refreshStats(); }
+function addPoints(n){ state.points+=n; save(); toast("🎉 +"+n+" điểm! Tổng: "+state.points+" điểm"); }
+function dayKey(d){ d=d||new Date(); return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2); }
+function todayMinutes(){ return Math.floor(state.days[dayKey()]||0); }
+function streak(){
+  var n=0, d=new Date();
+  if(!(state.days[dayKey(d)]>0)){ d.setDate(d.getDate()-1); }
+  while(state.days[dayKey(d)]>0){ n++; d.setDate(d.getDate()-1); }
+  return n;
+}
+/* study-time tracker: counts real minutes while the page is open */
+setInterval(function(){
+  if(document.hidden) return;
+  var k=dayKey(); state.days[k]=(state.days[k]||0)+0.25;
+  try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){}
+  refreshStats();
+},15000);
+function refreshStats(){
+  document.getElementById("stPoints").textContent=state.points;
+  document.getElementById("stUnits").textContent=state.unitsDone.length+"/12";
+  document.getElementById("stStreak").textContent=streak();
+  var earned=BADGES.filter(function(b){return b.cond(state);});
+  document.getElementById("stBadges").textContent=earned.length+"/"+BADGES.length;
+  document.getElementById("pgPoints").textContent=state.points;
+  document.getElementById("pgUnits").textContent=state.unitsDone.length;
+  document.getElementById("pgStreak").textContent=streak();
+  document.getElementById("pgBar").style.width=(state.unitsDone.length/12*100)+"%";
+  var tm=todayMinutes();
+  document.getElementById("pgGoalMin").textContent=tm;
+  document.getElementById("pgGoalBar").style.width=Math.min(100, tm/(state.goal||15)*100)+"%";
+  document.getElementById("badgeGrid").innerHTML=BADGES.map(function(b){
+    var on=b.cond(state); return '<div class="badge'+(on?' earned':'')+'">'+b.icon+" "+b.name+(on?" ✓":"")+"</div>";
+  }).join("");
+  renderPlaceSummary(); renderReviewList(); renderContinue(); renderGrid();
+}
+var toastTimer=null;
+function toast(msg){ var t=document.getElementById("toast"); t.textContent=msg; t.classList.remove("hidden"); clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.add("hidden");},2600); }
+
+/* ============ REVIEW LIST ("Cần ôn lại") ============ */
+function addReview(key, label, sub){
+  if(!state.review[key]){ state.review[key]={label:label, sub:sub, ts:Date.now()}; }
+}
+function removeReview(key){ delete state.review[key]; }
+function renderReviewList(){
+  var box=document.getElementById("reviewList"); if(!box) return;
+  var keys=Object.keys(state.review).sort(function(a,b){return state.review[b].ts-state.review[a].ts;});
+  if(!keys.length){ box.innerHTML='<p class="explain">Danh sách đang trống — em chưa có câu/từ nào sai. Cố gắng giữ phong độ nhé! 🌟</p>'; return; }
+  box.innerHTML=keys.slice(0,40).map(function(k){
+    var r=state.review[k];
+    return '<div class="revitem"><b>'+esc(r.label)+'</b><span class="rs">'+esc(r.sub)+'</span><button type="button" class="ghost" data-review-done="'+esc(k)+'" style="margin-top:6px;padding:6px 14px;min-height:38px">✔ Đã ôn xong</button></div>';
+  }).join("");
+  box.querySelectorAll("[data-review-done]").forEach(function(el){
+    el.addEventListener("click",function(){ removeReview(el.dataset.reviewDone); save(); toast("Đã bỏ khỏi danh sách ôn lại ✔"); });
+  });
+}
+
+/* ============ FLASHCARD SCHEDULING (1 / 3 / 7 / 14 days) ============ */
+var INTERVALS=[1,3,7,14];
+function cardKey(unitId, idx){ return "u"+unitId+"w"+idx; }
+function dueCards(){
+  var now=Date.now(), out=[];
+  UNITS.forEach(function(u){ u.vocab.forEach(function(w,i){
+    var c=state.cards[cardKey(u.id,i)];
+    if(c && c.due<=now) out.push({unit:u, idx:i, card:c});
+  });});
+  return out;
+}
+function markCard(unitId, idx, known){
+  var k=cardKey(unitId, idx), c=state.cards[k]||{stage:0, due:0};
+  if(known){ c.stage=Math.min((c.stage||0)+1, INTERVALS.length); }
+  else { c.stage=0; var u=unitById(unitId); addReview("card_"+k, u.vocab[idx][0]+" — "+u.vocab[idx][2], "Từ này em chưa nhớ. Nghĩa: "+u.vocab[idx][2]+". Ví dụ: "+u.vocab[idx][3]); }
+  var days=INTERVALS[Math.min(c.stage, INTERVALS.length-1)];
+  if(!known) days=1;
+  c.due=Date.now()+days*86400000;
+  state.cards[k]=c; save();
+}
+function cardStatusText(unitId, idx){
+  var c=state.cards[cardKey(unitId, idx)];
+  if(!c) return "Thẻ mới — chưa vào lịch ôn";
+  var d=new Date(c.due), today=new Date();
+  if(c.due<=Date.now()) return "🔁 Đã đến lịch ôn hôm nay";
+  var diff=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-new Date(today.getFullYear(),today.getMonth(),today.getDate()))/86400000);
+  return "Đã nhớ "+(c.stage||0)+" lần • ôn tiếp sau "+diff+" ngày";
+}
+
+/* ============ SPEECH (browser teacher) ============ */
+var speed=0.95;
+function pickVoice(){
+  var want=document.getElementById("voiceSel").value;
+  var vs=window.speechSynthesis?speechSynthesis.getVoices():[];
+  var en=vs.filter(function(v){return /^en([-_]|$)/i.test(v.lang);});
+  if(!en.length) return null;
+  var female=en.filter(function(v){return /female|zira|samantha|google us english|aria|jenny|susan|karen/i.test(v.name);});
+  var male=en.filter(function(v){return /male|david|daniel|guy|christopher|alex/i.test(v.name);});
+  if(want==="female") return female[0]||en[0];
+  return male[0]||en[0];
+}
+function speak(text){
+  if(!("speechSynthesis" in window)){ toast("Máy của em chưa hỗ trợ giọng đọc. Hãy thử mở bằng Chrome nhé!"); return; }
+  speechSynthesis.cancel();
+  var u=new SpeechSynthesisUtterance(text); u.lang="en-US"; u.rate=speed;
+  var v=pickVoice(); if(v) u.voice=v;
+  speechSynthesis.speak(u);
+}
+if("speechSynthesis" in window){ speechSynthesis.onvoiceschanged=function(){}; }
+document.getElementById("testVoice").addEventListener("click",function(){ speak("Hello! I am your English teacher. Let's learn together, step by step."); });
+document.getElementById("spdSlow").addEventListener("click",function(){ speed=0.7; this.classList.add("on"); document.getElementById("spdNorm").classList.remove("on"); toast("Đã chọn tốc độ chậm 🐢"); });
+document.getElementById("spdNorm").addEventListener("click",function(){ speed=0.95; this.classList.add("on"); document.getElementById("spdSlow").classList.remove("on"); toast("Đã chọn tốc độ vừa ▶"); });
+
+/* ============ NAV ============ */
+var VIEWS=["home","lesson","review","place","exam","entrance","progress","guide"];
+function show(view){
+  VIEWS.forEach(function(v){ document.getElementById("view-"+v).classList.toggle("hidden", v!==view); });
+  document.querySelectorAll(".tabs button").forEach(function(b){ b.classList.toggle("on", b.dataset.tab===view || (view==="lesson"&&b.dataset.tab==="home")); });
+  window.scrollTo({top:0});
+}
+document.querySelectorAll(".tabs button").forEach(function(b){ b.addEventListener("click",function(){ show(b.dataset.tab); }); });
+document.getElementById("backHome").addEventListener("click",function(){ show("home"); });
+document.getElementById("backFromReview").addEventListener("click",function(){ show("home"); });
+document.getElementById("backFromPlace").addEventListener("click",function(){ show("home"); });
+document.getElementById("resetBtn").addEventListener("click",function(){ document.getElementById("confirmModal").classList.remove("hidden"); });
+document.getElementById("cmNo").addEventListener("click",function(){ document.getElementById("confirmModal").classList.add("hidden"); });
+document.getElementById("cmYes").addEventListener("click",function(){
+  document.getElementById("confirmModal").classList.add("hidden");
+  state={points:0,correct:0,examCorrect:0,unitsDone:[],parts:{},answered:{},cards:{},review:{},days:{},drafts:{},checks:{},placement:null,placeAns:{},goal:15};
+  save(); show("home"); toast("Đã xóa tiến độ. Bắt đầu lại nhé! 🌱");
+});
+document.getElementById("btnInstall").addEventListener("click",function(){ document.getElementById("installBox").classList.toggle("hidden"); });
+document.getElementById("btnShare").addEventListener("click",function(){ document.getElementById("shareBox").classList.toggle("hidden"); });
+
+/* ============ HELPERS ============ */
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+function unitById(id){ return UNITS.filter(function(u){return u.id===id;})[0]; }
+function markPart(unitId, part){
+  var k=unitId+"_"+part;
+  if(state.parts[k]){ save(); return; }
+  state.parts[k]=true; addPoints(10);
+  var need=["vocab","grammar","listen","read","speak","write"];
+  var all=need.every(function(p){ return state.parts[unitId+"_"+p]; });
+  if(all && state.unitsDone.indexOf(unitId)<0){ state.unitsDone.push(unitId); save(); toast("🏆 Chúc mừng! Em đã hoàn thành Unit "+unitId+"!"); }
+}
+
+/* ============ QUIZ ENGINE — retry allowed, errors recorded ============ */
+/* qs item: [question, [options], correctIndex, explanation?]                    */
+/* state.answered[key]: 1 = correct first try, 2 = correct on retry, -1 = wrong  */
+function quizHTML(qs, prefix){
+  return qs.map(function(q,i){
+    var opts=q[1].map(function(o,j){ return '<button type="button" class="opt" data-q="'+prefix+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+". "+esc(o)+"</button>"; }).join("");
+    return '<div class="q"><p>'+(i+1)+". "+esc(q[0])+'</p><div class="opts">'+opts+'</div><div class="explain hidden" id="ex-'+prefix+i+'"></div></div>';
+  }).join("");
+}
+function bindQuiz(container, qs, prefix, opts){
+  opts=opts||{};
+  function paint(qi){
+    var key=prefix+qi, st=state.answered[key];
+    var group=container.querySelectorAll('[data-q="'+prefix+qi+'"]');
+    var ex=document.getElementById("ex-"+prefix+qi);
+    group.forEach(function(b,idx){
+      if(st===1||st===2){ b.disabled=true; if(idx===qs[qi][2]) b.classList.add("correct"); }
+      else if(st===-1 && state["wrong_"+key]===idx){ b.classList.add("wrong"); b.disabled=true; }
+    });
+    if((st===1||st===2) && ex){ ex.innerHTML="✅ "+(st===2?"Đúng rồi (sau khi làm lại)! ":"Đúng rồi! ")+esc(qs[qi][3]||""); ex.classList.remove("hidden"); }
+  }
+  qs.forEach(function(q,qi){ paint(qi); });
+  function checkDone(){
+    var all=qs.every(function(q,qi){ var v=state.answered[prefix+qi]; return v===1||v===2; });
+    if(all && opts.onComplete) opts.onComplete();
+  }
+  container.querySelectorAll(".opt").forEach(function(btn){
+    if(btn.dataset.bound) return; btn.dataset.bound="1";
+    btn.addEventListener("click",function(){
+      var qi=parseInt(btn.dataset.q.replace(prefix,""),10), j=parseInt(btn.dataset.j,10);
+      var key=prefix+qi, st=state.answered[key];
+      if(st===1||st===2) return;
+      var ex=document.getElementById("ex-"+prefix+qi);
+      var correctIdx=qs[qi][2];
+      if(j===correctIdx){
+        var firstTry = (st===undefined);
+        state.answered[key]= firstTry?1:2;
+        if(firstTry) removeReview("q_"+key);
+        state.correct++; if(opts.isExam) state.examCorrect++;
+        paint(qi); addPoints(firstTry?10:5); checkDone();
+      } else {
+        state.answered[key]=-1; state["wrong_"+key]=j;
+        btn.classList.add("wrong"); btn.disabled=true;
+        addReview("q_"+key, qs[qi][0], "Đáp án đúng: "+qs[qi][1][correctIdx]+(qs[qi][3]?" — "+qs[qi][3]:""));
+        if(ex){ ex.innerHTML="❌ Chưa đúng — đọc giải thích rồi chọn lại nhé: "+esc(qs[qi][3]||("Đáp án đúng là "+String.fromCharCode(65+correctIdx)+".")); ex.classList.remove("hidden"); }
+        save();
+      }
+    });
+  });
+  checkDone();
+}
+
+
+/* ============ HOME GRID + CONTINUE PANEL ============ */
+function renderGrid(){
+  var g=document.getElementById("unitGrid"); if(!g) return;
+  g.innerHTML=UNITS.map(function(u){
+    var done=state.unitsDone.indexOf(u.id)>=0;
+    var started=["vocab","grammar","listen","read","speak","write"].some(function(p){return state.parts[u.id+"_"+p];});
+    return '<button type="button" class="card" data-open="'+u.id+'"><span class="uno">UNIT '+u.id+(done?' &nbsp;<span class="badge-done">ĐÃ XONG ✓</span>':(started?' &nbsp;<span class="badge-done" style="background:var(--amber);color:#231a00">ĐANG HỌC</span>':""))+'</span><h3>'+esc(u.en)+'</h3><span class="vi">'+esc(u.vi)+'</span><span class="gram">✏️ '+esc(u.gram)+'</span><span class="go">Vào học →</span></button>';
+  }).join("");
+  g.querySelectorAll("[data-open]").forEach(function(el){ el.addEventListener("click",function(){ openUnit(parseInt(el.dataset.open,10)); }); });
+}
+function renderContinue(){
+  var box=document.getElementById("continuePanel"); if(!box) return;
+  var next=UNITS.filter(function(u){ return state.unitsDone.indexOf(u.id)<0; })[0];
+  var due=dueCards().length, tm=todayMinutes(), goal=state.goal||15;
+  var html='<h3 style="margin:0 0 6px">▶ Tiếp tục học</h3>';
+  html+='<p style="margin:0 0 4px">⏱️ Hôm nay em đã học <b>'+tm+"/"+goal+' phút</b> • 🔥 Chuỗi ngày học: <b>'+streak()+' ngày</b></p>';
+  html+='<div class="progressbar" style="margin:6px 0 12px"><i style="width:'+Math.min(100,tm/goal*100)+'%"></i></div>';
+  html+='<p style="display:flex;gap:10px;flex-wrap:wrap;margin:0">';
+  if(next) html+='<button type="button" class="bigbtn" data-cont-unit="'+next.id+'">📘 Học tiếp: Unit '+next.id+" — "+esc(next.en)+'</button>';
+  if(due>0) html+='<button type="button" class="bigbtn amber" data-cont-review="1">🔁 Ôn tập hôm nay: '+due+' thẻ đến hạn</button>';
+  if(!state.placement) html+='<button type="button" class="ghost" data-cont-place="1">🧭 Kiểm tra đầu vào (10 câu) để biết điểm bắt đầu</button>';
+  html+='</p>';
+  if(state.placement){ var lv=PLACE_LEVELS.filter(function(l){return state.placement.score>=l.min&&state.placement.score<=l.max;})[0]; html+='<p class="explain" style="margin:8px 0 0">🧭 Kết quả kiểm tra đầu vào: <b>'+state.placement.score+'/10 — '+esc(lv?lv.label:"")+'</b>. '+(lv?esc(lv.text):"")+'</p>'; }
+  box.innerHTML=html;
+  var cu=box.querySelector("[data-cont-unit]"); if(cu) cu.addEventListener("click",function(){ openUnit(parseInt(cu.dataset.contUnit,10)); });
+  var cr=box.querySelector("[data-cont-review]"); if(cr) cr.addEventListener("click",function(){ openReview(); });
+  var cp=box.querySelector("[data-cont-place]"); if(cp) cp.addEventListener("click",function(){ openPlacement(); });
+}
+
+/* ============ LESSON ============ */
+var curUnit=null, curSkill="vocab", vocabMode="list", fcIndex=0, fcFlipped=false;
+function openUnit(id){ curUnit=unitById(id); curSkill="vocab"; vocabMode="list"; fcIndex=0; fcFlipped=false; renderLesson(); show("lesson"); }
+function splitSentences(text){ var m=text.match(/[^.!?]+[.!?]+/g); return m?m.map(function(s){return s.trim();}):[text]; }
+function dictTarget(sentence){
+  var words=sentence.replace(/[^A-Za-z' ]/g," ").split(/\s+/).filter(function(w){return w.length>=4;});
+  if(!words.length) return null;
+  return words.sort(function(a,b){return b.length-a.length;})[0];
+}
+function renderLesson(){
+  var u=curUnit, b=document.getElementById("lessonBody");
+  var skills=[["vocab","📚 Từ vựng"],["grammar","📐 Ngữ pháp"],["listen","🎧 Nghe"],["read","📖 Đọc"],["speak","🗣️ Nói"],["write","✍️ Viết"]];
+  var nav=skills.map(function(s){ var done=state.parts[u.id+"_"+s[0]]; return '<button type="button" data-skill="'+s[0]+'" class="'+(curSkill===s[0]?"on":"")+'">'+s[1]+(done?" ✓":"")+"</button>"; }).join("");
+  var body="";
+  if(curSkill==="vocab") body=vocabHTML(u);
+  if(curSkill==="grammar") body=grammarHTML(u);
+  if(curSkill==="listen"){
+    var sents=splitSentences(u.listen.script);
+    body='<p>Nghe giáo viên ảo đọc cả bài (có thể nghe nhiều lần), hoặc nghe <b>từng câu</b> để ngấm dần, rồi trả lời câu hỏi.</p>'
+      +'<p><button type="button" class="bigbtn amber" id="playListen">🔊 Nghe cả bài</button> <button type="button" class="ghost" id="showScript">Hiện lời thoại</button></p>'
+      +'<div class="sentrow">'+sents.map(function(s,i){ return '<button type="button" data-sent="'+i+'">🔊 Câu '+(i+1)+'</button>'; }).join("")+'</div>'
+      +'<div class="passage hidden" id="scriptBox" style="margin-top:12px">'+esc(u.listen.script)+'</div>'
+      +quizHTML(u.listen.qs,"L"+u.id+"_")
+      +'<h3 style="margin:20px 0 4px">✍️ Nghe chép (dictation)</h3><p class="sub" style="margin-bottom:6px">Nghe từng câu, điền từ còn thiếu vào chỗ trống. Điền đúng mỗi từ được +5 điểm.</p>'
+      +sents.slice(0,3).map(function(s,i){
+          var t=dictTarget(s); if(!t) return "";
+          var shown=esc(s).replace(new RegExp("\\b"+t+"\\b"),"_____");
+          var doneD=state.answered["D"+u.id+"_"+i]===1;
+          return '<div class="q"><p>🔊 Câu '+(i+1)+':</p><div class="passage" style="font-size:16.5px">'+shown+'</div><div class="dictrow"><button type="button" class="ghost" data-dplay="'+i+'">🔊 Nghe câu này</button><input type="text" id="dict-'+i+'" placeholder="Điền từ còn thiếu…" '+(doneD?"disabled":"")+' aria-label="Từ còn thiếu câu '+(i+1)+'"><button type="button" class="bigbtn" data-dcheck="'+i+'" '+(doneD?"disabled":"")+'>Kiểm tra</button></div><div class="explain" id="dex-'+i+'">'+(doneD?"✅ Đúng rồi: "+esc(t):"")+'</div></div>';
+        }).join("");
+  }
+  if(curSkill==="read"){
+    body='<h3 style="margin:4px 0 8px">'+esc(u.read.title)+'</h3><div class="passage">'+esc(u.read.text)+'</div><p style="margin-top:12px"><button type="button" class="ghost" id="readAloud">🔊 Nghe đọc bài này</button></p>'+quizHTML(u.read.qs,"R"+u.id+"_");
+  }
+  if(curSkill==="speak"){
+    body=u.speak.map(function(p,i){ return '<div class="q"><p>❓ '+esc(p[0])+'</p><div class="passage">💬 Mẫu: '+esc(p[1])+'</div><p style="margin-top:8px"><button type="button" class="bigbtn" data-say="'+esc(p[1])+'">🔊 Nghe câu mẫu</button></p><p class="explain">Nghe xong hãy đọc TO theo 3 lần, rồi tự trả lời bằng ý của em.</p></div>'; }).join("")
+      +'<div class="scorebox"><b>🎙️ Ghi âm giọng của em</b><p class="explain" style="margin:4px 0">Chọn một câu mẫu ở trên, bấm “Nghe câu mẫu”, rồi ghi âm chính giọng của em để nghe lại và so sánh. Bản ghi chỉ nằm trên máy của em, không gửi đi đâu cả.</p>'
+      +'<p style="display:flex;gap:10px;flex-wrap:wrap;margin:8px 0"><button type="button" class="bigbtn rec" id="recBtn">⏺ Bắt đầu ghi âm</button><button type="button" class="ghost" id="srBtn">🗣️ Thử nhận diện giọng nói (nếu máy hỗ trợ)</button></p>'
+      +'<audio id="recAudio" controls class="hidden"></audio><div class="explain" id="srOut"></div></div>'
+      +'<p style="margin-top:14px"><button type="button" class="bigbtn" id="doneSpeak">✔ Tôi đã luyện nói xong</button></p>';
+  }
+  if(curSkill==="write"){
+    var frames=u.write.frames.map(function(f,i){
+      var lv=["🌱 Câu khung dễ (cho bạn còn yếu)","🌿 Câu khung vừa","🌳 Câu khung nâng cao"][i];
+      return '<div class="frame"><b>'+lv+':</b> '+esc(f)+'</div>';
+    }).join("");
+    var bank=u.vocab.map(function(w){return w[0];}).join(" • ");
+    var chkItems=["Bài có đủ 60–80 từ chưa?","Có câu mở đầu giới thiệu chủ đề chưa?","Có dùng ít nhất 2 từ vựng của Unit này chưa?","Có dùng đúng điểm ngữ pháp của Unit ("+u.gram+") chưa?","Động từ đã chia đúng thì (quá khứ / hiện tại / tương lai) chưa?","Mỗi câu đã bắt đầu bằng chữ hoa và kết thúc bằng dấu câu chưa?","Có câu kết nêu cảm nghĩ hoặc kết luận chưa?"];
+    var chk=chkItems.map(function(it,i){ var on=state.checks[u.id+"_"+i]; return '<li><button type="button" data-chk="'+i+'" style="border:0;background:transparent;width:100%;text-align:left;font:inherit;color:inherit;padding:0;margin:0;min-height:0;cursor:pointer">'+(on?"✅ ":"⬜ ")+esc(it)+"</button></li>"; }).join("");
+    body='<p><b>Đề bài:</b> '+esc(u.write.prompt)+'</p><p class="explain">💡 Gợi ý dàn ý: '+esc(u.write.tips)+'</p>'
+      +'<h4 style="margin:12px 0 4px">Câu khung để bắt đầu (chọn theo sức của em)</h4>'+frames
+      +'<div class="frame"><b>🏦 Ngân hàng từ của Unit này:</b> '+esc(bank)+'</div>'
+      +'<textarea id="writeBox" placeholder="Viết bài của em vào đây (60–80 từ)… Bài nháp tự lưu trên máy, em quay lại viết tiếp bất cứ lúc nào." aria-label="Khung viết bài">'+esc(state.drafts[u.id]||"")+'</textarea>'
+      +'<p><span id="wordCount">0 từ</span> <span class="explain">(bản nháp tự lưu ✔)</span></p>'
+      +'<p><button type="button" class="bigbtn amber" id="checkWrite">Xem bài mẫu</button></p>'
+      +'<div class="model hidden" id="modelBox"><b>Bài mẫu:</b> '+esc(u.write.model)+'</div>'
+      +'<h4 style="margin:16px 0 4px">🔍 Tự sửa bài theo danh mục (bấm vào từng dòng khi đã kiểm tra xong)</h4><ul class="chk">'+chk+'</ul>'
+      +'<button type="button" class="bigbtn" id="doneWrite">✔ Tôi đã viết &amp; tự sửa xong</button>';
+  }
+  b.innerHTML='<span style="font-family:\'Space Grotesk\';color:var(--teal);font-weight:700;letter-spacing:.08em;font-size:13px">UNIT '+u.id+'</span><h2>'+esc(u.en)+'</h2><p class="sub" style="margin:0">'+esc(u.vi)+' • ✏️ Ngữ pháp: '+esc(u.gram)+'</p><div class="skillnav">'+nav+'</div><div class="panel">'+body+'</div>';
+  b.querySelectorAll("[data-skill]").forEach(function(el){ el.addEventListener("click",function(){ curSkill=el.dataset.skill; renderLesson(); }); });
+  b.querySelectorAll("[data-say]").forEach(function(el){ el.addEventListener("click",function(){ speak(el.dataset.say); }); });
+  bindVocab(u); bindGrammar(u);
+  if(curSkill==="listen"){
+    document.getElementById("playListen").addEventListener("click",function(){ speak(u.listen.script); });
+    document.getElementById("showScript").addEventListener("click",function(){ document.getElementById("scriptBox").classList.toggle("hidden"); });
+    var sents=splitSentences(u.listen.script);
+    b.querySelectorAll("[data-sent]").forEach(function(el){ el.addEventListener("click",function(){ speak(sents[parseInt(el.dataset.sent,10)]); }); });
+    b.querySelectorAll("[data-dplay]").forEach(function(el){ el.addEventListener("click",function(){ speak(sents[parseInt(el.dataset.dplay,10)]); }); });
+    b.querySelectorAll("[data-dcheck]").forEach(function(el){ el.addEventListener("click",function(){
+      var i=parseInt(el.dataset.dcheck,10), t=dictTarget(sents[i]);
+      var inp=document.getElementById("dict-"+i), ex=document.getElementById("dex-"+i);
+      var val=(inp.value||"").trim().toLowerCase();
+      if(val===t.toLowerCase()){ state.answered["D"+u.id+"_"+i]=1; inp.disabled=true; el.disabled=true; ex.textContent="✅ Đúng rồi: "+t; addPoints(5); }
+      else { ex.textContent="❌ Chưa đúng. Nghe lại câu rồi thử lần nữa nhé! (Gợi ý: từ có "+t.length+" chữ cái, bắt đầu bằng '"+t.charAt(0)+"')"; }
+    }); });
+    bindQuiz(b, u.listen.qs, "L"+u.id+"_", {onComplete:function(){ if(!state.parts[u.id+"_listen"]){ markPart(u.id,"listen"); renderLesson(); } }});
+  }
+  if(curSkill==="read"){
+    document.getElementById("readAloud").addEventListener("click",function(){ speak(u.read.text); });
+    bindQuiz(b, u.read.qs, "R"+u.id+"_", {onComplete:function(){ if(!state.parts[u.id+"_read"]){ markPart(u.id,"read"); renderLesson(); } }});
+  }
+  if(curSkill==="speak"){ bindSpeak(u); var ds=document.getElementById("doneSpeak"); if(ds) ds.addEventListener("click",function(){ markPart(u.id,"speak"); renderLesson(); }); }
+  if(curSkill==="write"){ bindWrite(u); }
+}
+
+/* ---- Vocabulary: list / flashcards / active-recall test ---- */
+function vocabTestQs(u){
+  return u.vocab.map(function(w,i){
+    var pool, qtext, expl, correct;
+    if(i%2===0){ pool=u.vocab.filter(function(x){return x!==w;}).map(function(x){return x[2];}); correct=w[2]; qtext="Từ “"+w[0]+"” ("+w[1]+") có nghĩa là gì?"; expl="“"+w[0]+"” = "+w[2]+". Ví dụ: "+w[3]; }
+    else { pool=u.vocab.filter(function(x){return x!==w;}).map(function(x){return x[0];}); correct=w[0]; qtext="“"+w[2]+"” trong tiếng Anh là từ nào?"; expl="“"+w[2]+"” = “"+w[0]+"” ("+w[1]+")."; }
+    var opts=[pool[i%pool.length], pool[(i+2)%pool.length], pool[(i+4)%pool.length]];
+    var pos=(i*3+1)%4;
+    opts.splice(pos,0,correct);
+    return [qtext, opts, pos, expl];
+  });
+}
+function vocabHTML(u){
+  var modes=[["list","📖 Danh sách từ"],["cards","🃏 Thẻ ghi nhớ"],["test","🎯 Kiểm tra nhớ từ"]];
+  var nav='<div class="subnav">'+modes.map(function(m){ return '<button type="button" data-vmode="'+m[0]+'" class="'+(vocabMode===m[0]?"on":"")+'">'+m[1]+"</button>"; }).join("")+"</div>";
+  if(vocabMode==="list"){
+    return nav+'<div class="vocab">'+u.vocab.map(function(w){ return '<div class="vword"><div><b>'+esc(w[0])+'</b><span class="ipa">'+esc(w[1])+'</span><span class="mean">'+esc(w[2])+'</span><span class="ex">“'+esc(w[3])+'”</span></div><button type="button" class="spk" data-say="'+esc(w[0])+'" aria-label="Nghe phát âm '+esc(w[0])+'">🔊</button></div>'; }).join("")+'</div><p class="explain">Bấm nút loa nghe phát âm, đọc theo 3 lần và đọc cả câu ví dụ. Sau đó chuyển sang <b>Thẻ ghi nhớ</b> và <b>Kiểm tra nhớ từ</b> để nhớ thật lâu.</p>';
+  }
+  if(vocabMode==="cards"){
+    var total=u.vocab.length, idx=Math.min(fcIndex,total-1), w=u.vocab[idx];
+    var inner=fcFlipped
+      ? '<div class="fm">'+esc(w[2])+'</div><div class="fe">“'+esc(w[3])+'”</div>'
+      : '<div class="fw">'+esc(w[0])+'</div><div class="fi">'+esc(w[1])+'</div><div class="explain">Hãy tự nhớ nghĩa của từ này trước khi lật thẻ!</div>';
+    return nav+'<p class="explain" style="margin-top:0">Thẻ '+(idx+1)+"/"+total+" • "+esc(cardStatusText(u.id,idx))+'</p>'
+      +'<div class="flashcard">'+inner+'</div>'
+      +'<div class="fcbtns">'
+      +'<button type="button" class="ghost" id="fcPrev">← Thẻ trước</button>'
+      +'<button type="button" class="bigbtn amber" id="fcFlip">'+(fcFlipped?"Xem lại mặt trước":"Lật thẻ xem nghĩa")+'</button>'
+      +'<button type="button" class="ghost" id="fcNext">Thẻ sau →</button></div>'
+      +(fcFlipped?'<div class="fcbtns"><button type="button" class="bigbtn" id="fcKnown">✔ Đã nhớ từ này</button><button type="button" class="bigbtn rec" id="fcUnknown">↺ Chưa nhớ — ôn lại</button></div><p class="explain" style="text-align:center">“Đã nhớ” sẽ đưa thẻ vào lịch ôn sau 1 → 3 → 7 → 14 ngày. “Chưa nhớ” sẽ đưa từ vào danh sách Cần ôn lại.</p>':"");
+  }
+  /* test mode: active recall, both directions */
+  return nav+'<p class="sub" style="margin-bottom:6px">Đọc nghĩa rồi tự nhớ từ (và ngược lại) — đây là cách nhớ lâu nhất. Sai câu nào, từ đó tự vào danh sách “Cần ôn lại”. Làm đúng hết 8 câu là hoàn thành phần Từ vựng.</p>'+quizHTML(vocabTestQs(u),"VT"+u.id+"_");
+}
+function bindVocab(u){
+  if(curSkill!=="vocab") return;
+  var b=document.getElementById("lessonBody");
+  b.querySelectorAll("[data-vmode]").forEach(function(el){ el.addEventListener("click",function(){ vocabMode=el.dataset.vmode; fcFlipped=false; renderLesson(); }); });
+  if(vocabMode==="cards"){
+    var total=u.vocab.length;
+    document.getElementById("fcFlip").addEventListener("click",function(){ fcFlipped=!fcFlipped; renderLesson(); });
+    document.getElementById("fcPrev").addEventListener("click",function(){ fcIndex=(fcIndex+total-1)%total; fcFlipped=false; renderLesson(); });
+    document.getElementById("fcNext").addEventListener("click",function(){ fcIndex=(fcIndex+1)%total; fcFlipped=false; renderLesson(); });
+    var kn=document.getElementById("fcKnown"), un=document.getElementById("fcUnknown");
+    if(kn) kn.addEventListener("click",function(){ markCard(u.id, fcIndex, true); toast("✔ Đã nhớ! Thẻ sẽ quay lại theo lịch ôn 1–3–7–14 ngày."); fcIndex=(fcIndex+1)%total; fcFlipped=false; renderLesson(); });
+    if(un) un.addEventListener("click",function(){ markCard(u.id, fcIndex, false); toast("↺ Không sao! Từ này đã vào danh sách Cần ôn lại."); fcIndex=(fcIndex+1)%total; fcFlipped=false; renderLesson(); });
+  }
+  if(vocabMode==="test"){
+    var qs=vocabTestQs(u);
+    bindQuiz(b, qs, "VT"+u.id+"_", {onComplete:function(){ if(!state.parts[u.id+"_vocab"]){ markPart(u.id,"vocab"); toast("🎯 Tuyệt vời! Em đã nhớ hết từ vựng Unit "+u.id+"."); renderLesson(); } }});
+    /* wrong vocab answers feed the review list with word entries */
+    qs.forEach(function(q,i){ if(state.answered["VT"+u.id+"_"+i]===-1){ var w=u.vocab[i]; addReview("card_"+cardKey(u.id,i), w[0]+" — "+w[2], "Từ này em chưa nhớ. Nghĩa: "+w[2]+". Ví dụ: "+w[3]); } });
+  }
+}
+
+/* ---- Grammar ---- */
+function grammarHTML(u){
+  var g=GRAMMAR[u.id]; if(!g) return '<p class="explain">Phần ngữ pháp đang được biên soạn.</p>';
+  return '<h3 style="margin:4px 0 8px">📐 '+esc(g.title)+'</h3><div class="passage" style="font-size:16.5px">'+g.rule+'</div>'
+    +'<h4 style="margin:14px 0 6px">Ví dụ</h4>'+g.ex.map(function(e){ return '<div class="frame">'+e+'</div>'; }).join("")
+    +'<h4 style="margin:14px 0 6px">Luyện tập (sai thì đọc giải thích rồi làm lại)</h4>'+quizHTML(g.qs,"G"+u.id+"_");
+}
+function bindGrammar(u){
+  if(curSkill!=="grammar") return;
+  var g=GRAMMAR[u.id]; if(!g) return;
+  bindQuiz(document.getElementById("lessonBody"), g.qs, "G"+u.id+"_", {onComplete:function(){ if(!state.parts[u.id+"_grammar"]){ markPart(u.id,"grammar"); renderLesson(); } }});
+}
+
+/* ---- Speaking: recorder + optional speech recognition ---- */
+var mediaRecorder=null, recChunks=[], recStream=null;
+function bindSpeak(u){
+  var btn=document.getElementById("recBtn"), audio=document.getElementById("recAudio"), out=document.getElementById("srOut");
+  if(btn) btn.addEventListener("click",function(){
+    if(mediaRecorder && mediaRecorder.state==="recording"){
+      mediaRecorder.stop(); btn.textContent="⏺ Bắt đầu ghi âm"; btn.classList.add("rec"); return;
+    }
+    if(!navigator.mediaDevices || !window.MediaRecorder){ out.textContent="Trình duyệt này chưa hỗ trợ ghi âm. Em vẫn có thể nghe câu mẫu và đọc theo thật to nhé!"; return; }
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      recStream=stream; recChunks=[];
+      mediaRecorder=new MediaRecorder(stream);
+      mediaRecorder.ondataavailable=function(e){ if(e.data.size) recChunks.push(e.data); };
+      mediaRecorder.onstop=function(){
+        var blob=new Blob(recChunks,{type:"audio/webm"});
+        audio.src=URL.createObjectURL(blob); audio.classList.remove("hidden");
+        recStream.getTracks().forEach(function(t){t.stop();});
+        out.textContent="✔ Đã ghi xong! Bấm nút phát trên thanh âm thanh để nghe lại giọng của em, rồi so với câu mẫu.";
+      };
+      mediaRecorder.start(); btn.textContent="⏹ Dừng ghi âm"; out.textContent="🎙️ Đang ghi âm… em hãy đọc to câu mẫu nhé!";
+    }).catch(function(){ out.textContent="Em chưa cho phép dùng micro (hoặc máy không có micro). Hãy kiểm tra quyền micro của trình duyệt, hoặc luyện nói bằng cách đọc theo câu mẫu."; });
+  });
+  var srBtn=document.getElementById("srBtn");
+  if(srBtn) srBtn.addEventListener("click",function(){
+    var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+    if(!SR){ out.textContent="Máy/trình duyệt này chưa hỗ trợ nhận diện giọng nói (Chrome trên Android thường có). Em dùng phần ghi âm nghe lại ở trên cũng rất hiệu quả!"; return; }
+    var target=(u.speak[0]?u.speak[0][1]:"");
+    var rec=new SR(); rec.lang="en-US"; rec.interimResults=false;
+    out.textContent="🎧 Đang nghe… hãy đọc câu mẫu: “"+target+"”";
+    rec.onresult=function(ev){
+      var said=ev.results[0][0].transcript||"";
+      var norm=function(s){ return s.toLowerCase().replace(/[^a-z0-9' ]/g," ").split(/\s+/).filter(Boolean); };
+      var tw=norm(target), sw=norm(said), hit=0;
+      tw.forEach(function(w){ if(sw.indexOf(w)>=0) hit++; });
+      var pct=tw.length?Math.round(hit/tw.length*100):0;
+      out.innerHTML="Em vừa nói: “"+esc(said)+"”<br>Độ khớp với câu mẫu: <b>"+pct+"%</b>. "+(pct>=80?"Rất tốt! 🎉":(pct>=50?"Khá tốt — nghe lại câu mẫu và thử lần nữa nhé!":"Cứ bình tĩnh: nghe câu mẫu từng chút một rồi đọc theo."));
+    };
+    rec.onerror=function(){ out.textContent="Chưa nghe rõ. Em thử lại ở nơi yên tĩnh hơn, hoặc dùng phần ghi âm nghe lại."; };
+    try{ rec.start(); }catch(e){ out.textContent="Chưa bật được nhận diện giọng nói trên máy này."; }
+  });
+}
+
+/* ---- Writing: drafts, word count, checklist ---- */
+function bindWrite(u){
+  var wb=document.getElementById("writeBox"), wc=document.getElementById("wordCount");
+  function count(){ var n=wb.value.trim()?wb.value.trim().split(/\s+/).length:0; wc.textContent=n+" từ"; }
+  count();
+  wb.addEventListener("input",function(){ state.drafts[u.id]=wb.value; count(); try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} });
+  document.getElementById("checkWrite").addEventListener("click",function(){ document.getElementById("modelBox").classList.toggle("hidden"); });
+  document.querySelectorAll("[data-chk]").forEach(function(el){
+    el.addEventListener("click",function(){
+      var i=el.dataset.chk, k=u.id+"_"+i;
+      state.checks[k]=!state.checks[k];
+      el.textContent=(state.checks[k]?"✅ ":"⬜ ")+el.textContent.replace(/^(✅ |⬜ )/,"");
+      el.closest("li").classList.toggle("done", !!state.checks[k]);
+      save();
+    });
+  });
+  document.querySelectorAll(".chk li").forEach(function(li,i){ if(state.checks[u.id+"_"+i]) li.classList.add("done"); });
+  document.getElementById("doneWrite").addEventListener("click",function(){
+    var n=wb.value.trim()?wb.value.trim().split(/\s+/).length:0;
+    var checked=[0,1,2,3,4,5,6].filter(function(i){return state.checks[u.id+"_"+i];}).length;
+    if(n<30){ toast("Hãy viết ít nhất 30 từ (tốt nhất 60–80 từ) rồi mới hoàn thành nhé!"); return; }
+    if(checked<5){ toast("Hãy tự kiểm tra ít nhất 5/7 mục trong danh mục tự sửa trước nhé!"); return; }
+    markPart(u.id,"write"); renderLesson();
+  });
+}
+
+
+/* ============ REVIEW SESSION (due flashcards) ============ */
+var reviewQueue=[], reviewIdx=0, reviewFlipped=false;
+function openReview(){
+  reviewQueue=dueCards(); reviewIdx=0; reviewFlipped=false;
+  renderReview(); show("review");
+}
+function renderReview(){
+  var box=document.getElementById("reviewBody");
+  if(!reviewQueue.length){
+    box.innerHTML='<p style="margin:0">🎉 Hôm nay không còn thẻ nào đến hạn ôn. Khi em học từ mới ở các Unit và bấm “Đã nhớ”, thẻ sẽ quay lại đúng lịch 1–3–7–14 ngày để em ôn.</p>';
+    return;
+  }
+  var item=reviewQueue[reviewIdx], u=item.unit, w=u.vocab[item.idx];
+  var inner=reviewFlipped
+    ? '<div class="fm">'+esc(w[2])+'</div><div class="fe">“'+esc(w[3])+'”</div>'
+    : '<div class="fw">'+esc(w[0])+'</div><div class="fi">'+esc(w[1])+'</div><div class="explain">Unit '+u.id+" — "+esc(u.en)+'. Tự nhớ nghĩa trước khi lật thẻ nhé!</div>';
+  box.innerHTML='<p class="explain" style="margin-top:0">Thẻ '+(reviewIdx+1)+"/"+reviewQueue.length+' đến hạn ôn</p><div class="flashcard">'+inner+'</div>'
+    +'<div class="fcbtns"><button type="button" class="bigbtn amber" id="rvFlip">'+(reviewFlipped?"Xem lại mặt trước":"Lật thẻ")+'</button>'
+    +'<button type="button" class="ghost" id="rvSay">🔊 Nghe phát âm</button></div>'
+    +(reviewFlipped?'<div class="fcbtns"><button type="button" class="bigbtn" id="rvKnown">✔ Đã nhớ</button><button type="button" class="bigbtn rec" id="rvUnknown">↺ Chưa nhớ</button></div>':"");
+  document.getElementById("rvFlip").addEventListener("click",function(){ reviewFlipped=!reviewFlipped; renderReview(); });
+  document.getElementById("rvSay").addEventListener("click",function(){ speak(w[0]); });
+  var kn=document.getElementById("rvKnown"), un=document.getElementById("rvUnknown");
+  if(kn) kn.addEventListener("click",function(){ markCard(u.id,item.idx,true); reviewQueue=dueCards(); reviewIdx=Math.min(reviewIdx, Math.max(0,reviewQueue.length-1)); reviewFlipped=false; renderReview(); refreshStats(); });
+  if(un) un.addEventListener("click",function(){ markCard(u.id,item.idx,false); reviewQueue=dueCards(); reviewIdx=Math.min(reviewIdx, Math.max(0,reviewQueue.length-1)); reviewFlipped=false; renderReview(); refreshStats(); });
+}
+
+/* ============ PLACEMENT CHECK ============ */
+function openPlacement(){ renderPlacement(); show("place"); }
+function renderPlacement(){
+  var b=document.getElementById("placeBody");
+  if(state.placement){
+    var lv=PLACE_LEVELS.filter(function(l){return state.placement.score>=l.min&&state.placement.score<=l.max;})[0];
+    b.innerHTML='<div class="scorebox" style="margin-top:0">🎯 Em đạt <b>'+state.placement.score+'/10</b> — mức <b>'+esc(lv.label)+'</b>.<br>'+esc(lv.text)+'</div><p style="margin-top:12px"><button type="button" class="bigbtn" id="plGo">📘 Bắt đầu học theo gợi ý</button> <button type="button" class="ghost" id="plRedo">↺ Làm lại bài kiểm tra</button></p>';
+    document.getElementById("plGo").addEventListener("click",function(){
+      var next=UNITS.filter(function(u){ return state.unitsDone.indexOf(u.id)<0; })[0];
+      if(state.placement.score>=8){ show("exam"); } else if(next){ openUnit(next.id); } else { show("exam"); }
+    });
+    document.getElementById("plRedo").addEventListener("click",function(){
+      state.placement=null; state.placeAns={};
+      PLACEMENT.forEach(function(q,i){ delete state.answered["P"+i]; delete state["wrong_P"+i]; });
+      save(); renderPlacement();
+    });
+    return;
+  }
+  b.innerHTML=quizHTML(PLACEMENT,"P")+'<div class="scorebox hidden" id="placeResult"></div>';
+  bindQuiz(b, PLACEMENT, "P", {});
+  /* placement needs first-try scoring + completion check on every answer */
+  b.querySelectorAll(".opt").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      setTimeout(function(){
+        var done=PLACEMENT.every(function(q,i){ return state.answered["P"+i]!==undefined; });
+        PLACEMENT.forEach(function(q,i){ if(state.answered["P"+i]===1 && state.placeAns["P"+i]===undefined) state.placeAns["P"+i]=1; if(state.answered["P"+i]===-1 && state.placeAns["P"+i]===undefined) state.placeAns["P"+i]=0; });
+        if(done && !state.placement){
+          var score=PLACEMENT.filter(function(q,i){ return state.placeAns["P"+i]===1; }).length;
+          state.placement={score:score, ts:Date.now()}; save(); renderPlacement(); window.scrollTo({top:0});
+          toast("🎯 Kiểm tra xong! Em đạt "+score+"/10.");
+        } else { save(); }
+      },50);
+    });
+  });
+}
+function renderPlaceSummary(){
+  var box=document.getElementById("pgPlace"); if(!box) return;
+  if(state.placement){
+    var lv=PLACE_LEVELS.filter(function(l){return state.placement.score>=l.min&&state.placement.score<=l.max;})[0];
+    box.innerHTML='<p style="margin:0"><b>🧭 Kiểm tra đầu vào:</b> '+state.placement.score+'/10 — '+esc(lv?lv.label:"")+'. '+esc(lv?lv.text:"")+'</p>';
+  } else {
+    box.innerHTML='<p style="margin:0"><b>🧭 Chưa làm kiểm tra đầu vào.</b> <button type="button" class="ghost" id="pgPlaceBtn" style="padding:6px 14px;min-height:38px">Làm ngay (10 câu)</button></p>';
+    var btn=document.getElementById("pgPlaceBtn"); if(btn) btn.addEventListener("click",function(){ openPlacement(); });
+  }
+}
+
+/* ============ EXAM ZONE (IELTS / TOEFL pathway with timers) ============ */
+var timers={};
+function startTimer(id, mins, el){
+  if(timers[id]) clearInterval(timers[id]);
+  var left=mins*60;
+  function tick(){
+    var m=Math.floor(left/60), s=left%60;
+    el.textContent="⏱ "+m+":"+("0"+s).slice(-2);
+    if(left<=0){ clearInterval(timers[id]); el.textContent="⏰ Hết giờ!"; toast("⏰ Hết giờ làm bài — kiểm tra lại đáp án của em nhé!"); }
+    left--;
+  }
+  tick(); timers[id]=setInterval(tick,1000);
+}
+function renderExam(){
+  var b=document.getElementById("examBody");
+  b.innerHTML=EXAM.map(function(ex,ei){
+    var html='<div class="panel" style="margin-bottom:16px"><span class="tag" style="background:var(--teal);color:#fff">'+esc(ex.step)+'</span> <span class="tag">'+esc(ex.type)+'</span><h3 style="margin:10px 0 6px">'+esc(ex.title)+'</h3>';
+    html+='<p class="explain" style="margin:0 0 10px">💡 '+esc(ex.tip)+'</p>';
+    if(ex.mins) html+='<p style="margin:0 0 10px"><button type="button" class="ghost" data-timer="'+ei+'">⏱ Bấm giờ '+ex.mins+' phút như phòng thi</button> <span class="timer" id="timer-'+ei+'"></span></p>';
+    if(ex.text) html+='<div class="passage">'+esc(ex.text)+'</div>';
+    if(ex.script) html+='<p><button type="button" class="bigbtn amber" data-exscript="'+ei+'">🔊 Nghe đoạn thông báo</button></p>';
+    if(ex.pairs){ html+=ex.pairs.map(function(p){ return '<div class="q"><p>❓ '+esc(p[0])+'</p><div class="passage">💬 Mẫu: '+esc(p[1])+'</div><p style="margin-top:8px"><button type="button" class="bigbtn" data-say="'+esc(p[1])+'">🔊 Nghe câu mẫu</button></p></div>'; }).join(""); }
+    if(ex.prompt){ html+='<p><b>Đề:</b> '+esc(ex.prompt)+'</p><textarea data-exwrite="'+ei+'" placeholder="Viết thử bài của em vào đây..." aria-label="Khung viết IELTS">'+esc(state.drafts["exam"+ei]||"")+'</textarea><p><button type="button" class="bigbtn amber" data-exmodel="'+ei+'">Xem bài mẫu &amp; gợi ý</button></p><div class="model hidden" id="exmodel-'+ei+'"><b>Bài mẫu:</b> '+esc(ex.model)+'<br><br>'+esc(ex.note)+'</div>'; }
+    if(ex.note && !ex.prompt) html+='<p class="explain">💡 '+esc(ex.note)+'</p>';
+    if(ex.qs) html+=quizHTML(ex.qs,"E"+ei+"_");
+    return html+'</div>';
+  }).join("");
+  b.querySelectorAll("[data-say]").forEach(function(el){ el.addEventListener("click",function(){ speak(el.dataset.say); }); });
+  b.querySelectorAll("[data-exscript]").forEach(function(el){ el.addEventListener("click",function(){ speak(EXAM[parseInt(el.dataset.exscript,10)].script); }); });
+  b.querySelectorAll("[data-exmodel]").forEach(function(el){ el.addEventListener("click",function(){ document.getElementById("exmodel-"+el.dataset.exmodel).classList.toggle("hidden"); }); });
+  b.querySelectorAll("[data-timer]").forEach(function(el){ el.addEventListener("click",function(){ var ei=parseInt(el.dataset.timer,10); startTimer("ex"+ei, EXAM[ei].mins, document.getElementById("timer-"+ei)); }); });
+  b.querySelectorAll("[data-exwrite]").forEach(function(el){ el.addEventListener("input",function(){ state.drafts["exam"+el.dataset.exwrite]=el.value; try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }); });
+  EXAM.forEach(function(ex,ei){ if(ex.qs) bindQuiz(b, ex.qs, "E"+ei+"_", {isExam:true}); });
+}
+
+/* ============ ENTRANCE EXAM ROOM ============ */
+function renderEntrance(){
+  var b=document.getElementById("entranceBody");
+  b.innerHTML=ENTRANCE.map(function(sec,si){
+    var html='<div class="panel" style="margin-bottom:16px"><h3 style="margin:4px 0 4px">'+esc(sec.title)+'</h3><p class="sub" style="margin-bottom:6px">'+esc(sec.sub)+'</p>';
+    if(sec.text) html+='<div class="passage">'+esc(sec.text)+'</div>';
+    return html+quizHTML(sec.qs,"N"+si+"_")+'</div>';
+  }).join("");
+  ENTRANCE.forEach(function(sec,si){ bindQuiz(b, sec.qs, "N"+si+"_", {}); });
+}
+
+/* ============ INIT ============ */
+renderExam();
+renderEntrance();
+renderGrid();
+refreshStats();
+</script>
+</body>
+</html>
